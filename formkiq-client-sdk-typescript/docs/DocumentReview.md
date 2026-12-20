@@ -21,7 +21,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocumentReview } from 'formkiq-client-sdk-typescript';
+import { DocumentReview } from '@formkiq/client-sdk-typescript';
 
 const instance: DocumentReview = {
     documentId,

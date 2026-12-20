@@ -12,7 +12,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocumentGenerateInsertDocument } from 'formkiq-client-sdk-typescript';
+import { DocumentGenerateInsertDocument } from '@formkiq/client-sdk-typescript';
 
 const instance: DocumentGenerateInsertDocument = {
     position,

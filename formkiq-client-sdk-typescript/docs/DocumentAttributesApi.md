@@ -25,7 +25,7 @@ import {
     DocumentAttributesApi,
     Configuration,
     AddDocumentAttributesRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentAttributesApi(configuration);
@@ -85,7 +85,7 @@ Delete a document attribute by using its key. For a JSON attribute, this deletes
 import {
     DocumentAttributesApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentAttributesApi(configuration);
@@ -145,7 +145,7 @@ Delete a specific document attribute key/value combination; the request will be 
 import {
     DocumentAttributesApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentAttributesApi(configuration);
@@ -209,7 +209,7 @@ Allocates the next value from the numbering sequence configured for the attribut
 import {
     DocumentAttributesApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentAttributesApi(configuration);
@@ -268,7 +268,7 @@ Get a document attribute by using its key  Requires READ_DOCUMENT_ATTRIBUTES or 
 import {
     DocumentAttributesApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentAttributesApi(configuration);
@@ -328,7 +328,7 @@ Get a listing of a document\'s attributes  Requires READ_DOCUMENT_ATTRIBUTES or 
 import {
     DocumentAttributesApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentAttributesApi(configuration);
@@ -392,7 +392,7 @@ import {
     DocumentAttributesApi,
     Configuration,
     SetDocumentAttributeRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentAttributesApi(configuration);
@@ -456,7 +456,7 @@ import {
     DocumentAttributesApi,
     Configuration,
     SetDocumentAttributesRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentAttributesApi(configuration);

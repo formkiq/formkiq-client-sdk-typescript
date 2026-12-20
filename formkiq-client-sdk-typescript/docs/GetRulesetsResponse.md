@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { GetRulesetsResponse } from 'formkiq-client-sdk-typescript';
+import { GetRulesetsResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: GetRulesetsResponse = {
     next,

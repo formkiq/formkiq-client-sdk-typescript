@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddDocusignRecipientViewRequest } from 'formkiq-client-sdk-typescript';
+import { AddDocusignRecipientViewRequest } from '@formkiq/client-sdk-typescript';
 
 const instance: AddDocusignRecipientViewRequest = {
     environment,

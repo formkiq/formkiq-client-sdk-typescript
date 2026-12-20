@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocumentSearchFilename } from 'formkiq-client-sdk-typescript';
+import { DocumentSearchFilename } from '@formkiq/client-sdk-typescript';
 
 const instance: DocumentSearchFilename = {
     beginsWith,

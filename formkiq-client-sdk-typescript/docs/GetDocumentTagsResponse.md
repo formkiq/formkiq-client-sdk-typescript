@@ -12,7 +12,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { GetDocumentTagsResponse } from 'formkiq-client-sdk-typescript';
+import { GetDocumentTagsResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: GetDocumentTagsResponse = {
     next,

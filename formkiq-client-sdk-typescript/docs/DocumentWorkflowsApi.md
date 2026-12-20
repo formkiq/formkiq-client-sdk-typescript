@@ -33,7 +33,7 @@ import {
     DocumentWorkflowsApi,
     Configuration,
     AddDocumentWorkflowRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentWorkflowsApi(configuration);
@@ -95,7 +95,7 @@ import {
     DocumentWorkflowsApi,
     Configuration,
     AddDocumentWorkflowDecisionsRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentWorkflowsApi(configuration);
@@ -160,7 +160,7 @@ import {
     DocumentWorkflowsApi,
     Configuration,
     AddQueueRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentWorkflowsApi(configuration);
@@ -216,7 +216,7 @@ import {
     DocumentWorkflowsApi,
     Configuration,
     AddWorkflowRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentWorkflowsApi(configuration);
@@ -271,7 +271,7 @@ Delete a Queue; available as an Add-On Module
 import {
     DocumentWorkflowsApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentWorkflowsApi(configuration);
@@ -325,7 +325,7 @@ Delete a Workflow; available as an Add-On Module
 import {
     DocumentWorkflowsApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentWorkflowsApi(configuration);
@@ -379,7 +379,7 @@ Gets a document workflow; available as an Add-On Module
 import {
     DocumentWorkflowsApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentWorkflowsApi(configuration);
@@ -440,7 +440,7 @@ Gets a document workflows; available as an Add-On Module
 import {
     DocumentWorkflowsApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentWorkflowsApi(configuration);
@@ -498,7 +498,7 @@ Get a queue; available as an Add-On Module
 import {
     DocumentWorkflowsApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentWorkflowsApi(configuration);
@@ -552,7 +552,7 @@ Get a listing of queues; available as an Add-On Module
 import {
     DocumentWorkflowsApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentWorkflowsApi(configuration);
@@ -609,7 +609,7 @@ Get a workflow; available as an Add-On Module
 import {
     DocumentWorkflowsApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentWorkflowsApi(configuration);
@@ -663,7 +663,7 @@ List documents in Workflow; available as an Add-On Module
 import {
     DocumentWorkflowsApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentWorkflowsApi(configuration);
@@ -723,7 +723,7 @@ List documents in Workflow Queue; available as an Add-On Module
 import {
     DocumentWorkflowsApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentWorkflowsApi(configuration);
@@ -783,7 +783,7 @@ Get a listing of workflows; available as an Add-On Module
 import {
     DocumentWorkflowsApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentWorkflowsApi(configuration);
@@ -844,7 +844,7 @@ import {
     DocumentWorkflowsApi,
     Configuration,
     SetWorkflowRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentWorkflowsApi(configuration);
@@ -906,7 +906,7 @@ import {
     DocumentWorkflowsApi,
     Configuration,
     UpdateWorkflowRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentWorkflowsApi(configuration);

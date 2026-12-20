@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { UpdateResponse } from 'formkiq-client-sdk-typescript';
+import { UpdateResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: UpdateResponse = {
     message,

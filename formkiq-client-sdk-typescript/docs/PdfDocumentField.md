@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { PdfDocumentField } from 'formkiq-client-sdk-typescript';
+import { PdfDocumentField } from '@formkiq/client-sdk-typescript';
 
 const instance: PdfDocumentField = {
     field,

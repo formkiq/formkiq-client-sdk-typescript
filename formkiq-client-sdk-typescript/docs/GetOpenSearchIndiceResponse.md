@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { GetOpenSearchIndiceResponse } from 'formkiq-client-sdk-typescript';
+import { GetOpenSearchIndiceResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: GetOpenSearchIndiceResponse = {
     indices,

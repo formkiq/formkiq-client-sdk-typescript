@@ -13,7 +13,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocumentFulltextAttributeEq } from 'formkiq-client-sdk-typescript';
+import { DocumentFulltextAttributeEq } from '@formkiq/client-sdk-typescript';
 
 const instance: DocumentFulltextAttributeEq = {
     stringValue,

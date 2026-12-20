@@ -13,7 +13,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocumentGenerateDataSource } from 'formkiq-client-sdk-typescript';
+import { DocumentGenerateDataSource } from '@formkiq/client-sdk-typescript';
 
 const instance: DocumentGenerateDataSource = {
     name,

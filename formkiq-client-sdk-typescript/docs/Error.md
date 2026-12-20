@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { ModelError } from 'formkiq-client-sdk-typescript';
+import { ModelError } from '@formkiq/client-sdk-typescript';
 
 const instance: ModelError = {
     key,

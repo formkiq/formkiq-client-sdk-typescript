@@ -16,7 +16,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { WorkflowStepConditionCriterion } from 'formkiq-client-sdk-typescript';
+import { WorkflowStepConditionCriterion } from '@formkiq/client-sdk-typescript';
 
 const instance: WorkflowStepConditionCriterion = {
     source,

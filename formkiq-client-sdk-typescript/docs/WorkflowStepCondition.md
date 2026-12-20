@@ -12,7 +12,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { WorkflowStepCondition } from 'formkiq-client-sdk-typescript';
+import { WorkflowStepCondition } from '@formkiq/client-sdk-typescript';
 
 const instance: WorkflowStepCondition = {
     all,

@@ -13,7 +13,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { TextractQuery } from 'formkiq-client-sdk-typescript';
+import { TextractQuery } from '@formkiq/client-sdk-typescript';
 
 const instance: TextractQuery = {
     text,

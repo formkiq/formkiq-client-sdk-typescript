@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { BrandingConfig } from 'formkiq-client-sdk-typescript';
+import { BrandingConfig } from '@formkiq/client-sdk-typescript';
 
 const instance: BrandingConfig = {
     theme,

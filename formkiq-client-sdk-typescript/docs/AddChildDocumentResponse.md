@@ -12,7 +12,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddChildDocumentResponse } from 'formkiq-client-sdk-typescript';
+import { AddChildDocumentResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: AddChildDocumentResponse = {
     documentId,

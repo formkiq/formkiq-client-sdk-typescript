@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { SetDocumentAttributesRequest } from 'formkiq-client-sdk-typescript';
+import { SetDocumentAttributesRequest } from '@formkiq/client-sdk-typescript';
 
 const instance: SetDocumentAttributesRequest = {
     attributes,

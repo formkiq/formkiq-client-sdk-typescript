@@ -23,7 +23,7 @@ import {
     DocumentReviewsApi,
     Configuration,
     AddDocumentReviewRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentReviewsApi(configuration);
@@ -85,7 +85,7 @@ import {
     DocumentReviewsApi,
     Configuration,
     AddDocumentReviewDecisionRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentReviewsApi(configuration);
@@ -150,7 +150,7 @@ Get a document review by review id, including its effective countedDecisionTypes
 import {
     DocumentReviewsApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentReviewsApi(configuration);
@@ -210,7 +210,7 @@ Get a listing of all decisions for a document review, including records whose ty
 import {
     DocumentReviewsApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentReviewsApi(configuration);
@@ -276,7 +276,7 @@ Get a listing of reviews for a document, including the effective countedDecision
 import {
     DocumentReviewsApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentReviewsApi(configuration);
@@ -340,7 +340,7 @@ import {
     DocumentReviewsApi,
     Configuration,
     UpdateDocumentReviewRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentReviewsApi(configuration);

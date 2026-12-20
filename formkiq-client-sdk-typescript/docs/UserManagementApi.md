@@ -30,7 +30,7 @@ import {
     UserManagementApi,
     Configuration,
     AddGroupRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new UserManagementApi(configuration);
@@ -82,7 +82,7 @@ import {
     UserManagementApi,
     Configuration,
     AddUserRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new UserManagementApi(configuration);
@@ -134,7 +134,7 @@ import {
     UserManagementApi,
     Configuration,
     AddUserRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new UserManagementApi(configuration);
@@ -188,7 +188,7 @@ Delete Group
 import {
     UserManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new UserManagementApi(configuration);
@@ -239,7 +239,7 @@ Delete Username
 import {
     UserManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new UserManagementApi(configuration);
@@ -290,7 +290,7 @@ Returns a user group
 import {
     UserManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new UserManagementApi(configuration);
@@ -341,7 +341,7 @@ Returns the list of user groups
 import {
     UserManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new UserManagementApi(configuration);
@@ -395,7 +395,7 @@ Returns a list of group user belongs to
 import {
     UserManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new UserManagementApi(configuration);
@@ -452,7 +452,7 @@ Returns a user
 import {
     UserManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new UserManagementApi(configuration);
@@ -503,7 +503,7 @@ Returns the list of users
 import {
     UserManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new UserManagementApi(configuration);
@@ -557,7 +557,7 @@ Returns the list of users in a group
 import {
     UserManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new UserManagementApi(configuration);
@@ -614,7 +614,7 @@ Remove Username From Group
 import {
     UserManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new UserManagementApi(configuration);
@@ -668,7 +668,7 @@ Set User Operation (disable, enable, reset-password)
 import {
     UserManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new UserManagementApi(configuration);

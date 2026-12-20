@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { OcrConfig } from 'formkiq-client-sdk-typescript';
+import { OcrConfig } from '@formkiq/client-sdk-typescript';
 
 const instance: OcrConfig = {
     maxPagesPerTransaction,

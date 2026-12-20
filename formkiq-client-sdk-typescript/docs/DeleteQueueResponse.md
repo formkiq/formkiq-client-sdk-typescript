@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DeleteQueueResponse } from 'formkiq-client-sdk-typescript';
+import { DeleteQueueResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: DeleteQueueResponse = {
     message,

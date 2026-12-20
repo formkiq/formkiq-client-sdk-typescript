@@ -12,7 +12,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { WorkflowStepConditionAttributeValueComparisonTarget } from 'formkiq-client-sdk-typescript';
+import { WorkflowStepConditionAttributeValueComparisonTarget } from '@formkiq/client-sdk-typescript';
 
 const instance: WorkflowStepConditionAttributeValueComparisonTarget = {
     attributeKey,

@@ -13,7 +13,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { WorkflowStepConditionAttributeValueComparison } from 'formkiq-client-sdk-typescript';
+import { WorkflowStepConditionAttributeValueComparison } from '@formkiq/client-sdk-typescript';
 
 const instance: WorkflowStepConditionAttributeValueComparison = {
     sourceType,

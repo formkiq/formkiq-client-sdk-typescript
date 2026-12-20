@@ -13,7 +13,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { MatchDocumentTag } from 'formkiq-client-sdk-typescript';
+import { MatchDocumentTag } from '@formkiq/client-sdk-typescript';
 
 const instance: MatchDocumentTag = {
     key,

@@ -14,7 +14,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DataClassification } from 'formkiq-client-sdk-typescript';
+import { DataClassification } from '@formkiq/client-sdk-typescript';
 
 const instance: DataClassification = {
     llmPromptEntityName,

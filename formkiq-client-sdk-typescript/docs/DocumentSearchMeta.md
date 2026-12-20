@@ -14,7 +14,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocumentSearchMeta } from 'formkiq-client-sdk-typescript';
+import { DocumentSearchMeta } from '@formkiq/client-sdk-typescript';
 
 const instance: DocumentSearchMeta = {
     folder,

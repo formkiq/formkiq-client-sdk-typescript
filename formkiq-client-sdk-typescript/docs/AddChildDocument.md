@@ -23,7 +23,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddChildDocument } from 'formkiq-client-sdk-typescript';
+import { AddChildDocument } from '@formkiq/client-sdk-typescript';
 
 const instance: AddChildDocument = {
     path,

@@ -15,7 +15,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { RuleConditionMust } from 'formkiq-client-sdk-typescript';
+import { RuleConditionMust } from '@formkiq/client-sdk-typescript';
 
 const instance: RuleConditionMust = {
     attribute,

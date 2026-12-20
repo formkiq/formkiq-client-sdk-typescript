@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { SystemConfigurationWebUi } from 'formkiq-client-sdk-typescript';
+import { SystemConfigurationWebUi } from '@formkiq/client-sdk-typescript';
 
 const instance: SystemConfigurationWebUi = {
     ssoAutomaticSignIn,

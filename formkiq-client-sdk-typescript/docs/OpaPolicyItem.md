@@ -15,7 +15,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { OpaPolicyItem } from 'formkiq-client-sdk-typescript';
+import { OpaPolicyItem } from '@formkiq/client-sdk-typescript';
 
 const instance: OpaPolicyItem = {
     policy,

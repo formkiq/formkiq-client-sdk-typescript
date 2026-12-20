@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { OcrTableData } from 'formkiq-client-sdk-typescript';
+import { OcrTableData } from '@formkiq/client-sdk-typescript';
 
 const instance: OcrTableData = {
     value,

@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocumentsCompressRequest } from 'formkiq-client-sdk-typescript';
+import { DocumentsCompressRequest } from '@formkiq/client-sdk-typescript';
 
 const instance: DocumentsCompressRequest = {
     documentIds,

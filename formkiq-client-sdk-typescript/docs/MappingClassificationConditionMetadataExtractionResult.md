@@ -15,7 +15,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { MappingClassificationConditionMetadataExtractionResult } from 'formkiq-client-sdk-typescript';
+import { MappingClassificationConditionMetadataExtractionResult } from '@formkiq/client-sdk-typescript';
 
 const instance: MappingClassificationConditionMetadataExtractionResult = {
     sourceType,

@@ -26,7 +26,7 @@ import {
     AdvancedDocumentSearchApi,
     Configuration,
     AddDocumentFulltextRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new AdvancedDocumentSearchApi(configuration);
@@ -83,7 +83,7 @@ Remove full text search for a document from OpenSearch; available as an Add-On M
 import {
     AdvancedDocumentSearchApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new AdvancedDocumentSearchApi(configuration);
@@ -137,7 +137,7 @@ Remove document tags from OpenSearch; available as an Add-On Module
 import {
     AdvancedDocumentSearchApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new AdvancedDocumentSearchApi(configuration);
@@ -197,7 +197,7 @@ Remove document tag/value from OpenSearch; available as an Add-On Module
 import {
     AdvancedDocumentSearchApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new AdvancedDocumentSearchApi(configuration);
@@ -260,7 +260,7 @@ Retrieve an OpenSearch document\'s details, i.e., metadata
 import {
     AdvancedDocumentSearchApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new AdvancedDocumentSearchApi(configuration);
@@ -317,7 +317,7 @@ Endpoint for allowing custom, complex queries using the OpenSearch search API (h
 import {
     AdvancedDocumentSearchApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new AdvancedDocumentSearchApi(configuration);
@@ -375,7 +375,7 @@ import {
     AdvancedDocumentSearchApi,
     Configuration,
     DocumentFulltextRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new AdvancedDocumentSearchApi(configuration);
@@ -437,7 +437,7 @@ import {
     AdvancedDocumentSearchApi,
     Configuration,
     SetDocumentFulltextRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new AdvancedDocumentSearchApi(configuration);
@@ -495,7 +495,7 @@ import {
     AdvancedDocumentSearchApi,
     Configuration,
     UpdateDocumentFulltextRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new AdvancedDocumentSearchApi(configuration);

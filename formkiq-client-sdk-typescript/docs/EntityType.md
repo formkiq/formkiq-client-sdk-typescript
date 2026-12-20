@@ -13,7 +13,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { EntityType } from 'formkiq-client-sdk-typescript';
+import { EntityType } from '@formkiq/client-sdk-typescript';
 
 const instance: EntityType = {
     entityTypeId,

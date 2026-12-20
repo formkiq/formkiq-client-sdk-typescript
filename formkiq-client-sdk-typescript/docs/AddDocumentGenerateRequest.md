@@ -18,7 +18,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddDocumentGenerateRequest } from 'formkiq-client-sdk-typescript';
+import { AddDocumentGenerateRequest } from '@formkiq/client-sdk-typescript';
 
 const instance: AddDocumentGenerateRequest = {
     locale,

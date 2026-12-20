@@ -16,7 +16,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddWorkflowStep } from 'formkiq-client-sdk-typescript';
+import { AddWorkflowStep } from '@formkiq/client-sdk-typescript';
 
 const instance: AddWorkflowStep = {
     stepId,

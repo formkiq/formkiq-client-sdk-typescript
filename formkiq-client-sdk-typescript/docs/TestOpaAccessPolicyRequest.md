@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { TestOpaAccessPolicyRequest } from 'formkiq-client-sdk-typescript';
+import { TestOpaAccessPolicyRequest } from '@formkiq/client-sdk-typescript';
 
 const instance: TestOpaAccessPolicyRequest = {
     policyItems,

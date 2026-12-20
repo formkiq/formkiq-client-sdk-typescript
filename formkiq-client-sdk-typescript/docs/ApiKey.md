@@ -19,7 +19,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { ApiKey } from 'formkiq-client-sdk-typescript';
+import { ApiKey } from '@formkiq/client-sdk-typescript';
 
 const instance: ApiKey = {
     name,

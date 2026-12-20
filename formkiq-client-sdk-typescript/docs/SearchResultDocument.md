@@ -27,6 +27,7 @@ Name | Type | Description | Notes
 **contentLength** | **number** | Document size | [optional] [default to undefined]
 **versionId** | **string** | Document version | [optional] [default to undefined]
 **belongsToDocumentId** | **string** | Parent Document Identifier | [optional] [default to undefined]
+**documents** | [**Array&lt;ChildDocument&gt;**](ChildDocument.md) | Direct child documents from the selected site. Included when &#x60;POST /search&#x60; uses &#x60;includeChildDocuments&#x3D;true&#x60;. An empty array indicates that the result has no children in the selected site. | [optional] [default to undefined]
 **matchedAttribute** | [**DocumentSearchMatchAttribute**](DocumentSearchMatchAttribute.md) |  | [optional] [default to undefined]
 **matchedTag** | [**DocumentSearchMatchTag**](DocumentSearchMatchTag.md) |  | [optional] [default to undefined]
 **matchedTags** | [**Array&lt;DocumentSearchMatchTag&gt;**](DocumentSearchMatchTag.md) |  | [optional] [default to undefined]
@@ -37,7 +38,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { SearchResultDocument } from 'formkiq-client-sdk-typescript';
+import { SearchResultDocument } from '@formkiq/client-sdk-typescript';
 
 const instance: SearchResultDocument = {
     siteId,
@@ -62,6 +63,7 @@ const instance: SearchResultDocument = {
     contentLength,
     versionId,
     belongsToDocumentId,
+    documents,
     matchedAttribute,
     matchedTag,
     matchedTags,

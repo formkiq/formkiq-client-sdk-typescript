@@ -13,7 +13,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { SetSchemaAttributes } from 'formkiq-client-sdk-typescript';
+import { SetSchemaAttributes } from '@formkiq/client-sdk-typescript';
 
 const instance: SetSchemaAttributes = {
     compositeKeys,

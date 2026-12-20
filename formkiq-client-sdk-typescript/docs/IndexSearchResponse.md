@@ -12,7 +12,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { IndexSearchResponse } from 'formkiq-client-sdk-typescript';
+import { IndexSearchResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: IndexSearchResponse = {
     next,

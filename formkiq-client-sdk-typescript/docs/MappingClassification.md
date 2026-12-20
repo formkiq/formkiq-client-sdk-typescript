@@ -12,7 +12,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { MappingClassification } from 'formkiq-client-sdk-typescript';
+import { MappingClassification } from '@formkiq/client-sdk-typescript';
 
 const instance: MappingClassification = {
     classificationId,

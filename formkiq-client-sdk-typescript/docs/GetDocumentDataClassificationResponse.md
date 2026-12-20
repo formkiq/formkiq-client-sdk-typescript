@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { GetDocumentDataClassificationResponse } from 'formkiq-client-sdk-typescript';
+import { GetDocumentDataClassificationResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: GetDocumentDataClassificationResponse = {
     next,

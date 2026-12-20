@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { OpaPolicyAttributeInput } from 'formkiq-client-sdk-typescript';
+import { OpaPolicyAttributeInput } from '@formkiq/client-sdk-typescript';
 
 const instance: OpaPolicyAttributeInput = {
     matchUsername,

@@ -19,7 +19,7 @@ Retrieve a user\'s activities for a document
 import {
     UserActivitiesApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new UserActivitiesApi(configuration);
@@ -82,7 +82,7 @@ Retrieve an resource activities
 import {
     UserActivitiesApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new UserActivitiesApi(configuration);
@@ -202,7 +202,7 @@ Retrieve a user\'s activities
 import {
     UserActivitiesApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new UserActivitiesApi(configuration);

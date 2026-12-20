@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddDocusignSenderViewRequest } from 'formkiq-client-sdk-typescript';
+import { AddDocusignSenderViewRequest } from '@formkiq/client-sdk-typescript';
 
 const instance: AddDocusignSenderViewRequest = {
     environment,

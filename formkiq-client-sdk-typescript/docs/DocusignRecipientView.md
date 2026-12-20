@@ -16,7 +16,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocusignRecipientView } from 'formkiq-client-sdk-typescript';
+import { DocusignRecipientView } from '@formkiq/client-sdk-typescript';
 
 const instance: DocusignRecipientView = {
     returnUrl,

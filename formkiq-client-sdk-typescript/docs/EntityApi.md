@@ -29,7 +29,7 @@ import {
     EntityApi,
     Configuration,
     AddEntityRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new EntityApi(configuration);
@@ -91,7 +91,7 @@ import {
     EntityApi,
     Configuration,
     AddEntityTypeRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new EntityApi(configuration);
@@ -146,7 +146,7 @@ Deletes an entity.  Requires DELETE_RETENTION_POLICY for the PRESET RetentionPol
 import {
     EntityApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new EntityApi(configuration);
@@ -203,7 +203,7 @@ Deletes an entity attribute. Requires DELETE_ENTITY. Attributes cannot be remove
 import {
     EntityApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new EntityApi(configuration);
@@ -263,7 +263,7 @@ Deletes an entity type.  Requires DELETE_RETENTION_POLICY for the PRESET Retenti
 import {
     EntityApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new EntityApi(configuration);
@@ -317,7 +317,7 @@ Returns a list of entities.  Requires READ_RETENTION_POLICY for the PRESET Reten
 import {
     EntityApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new EntityApi(configuration);
@@ -380,7 +380,7 @@ Returns an entity.  Requires READ_RETENTION_POLICY for the PRESET RetentionPolic
 import {
     EntityApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new EntityApi(configuration);
@@ -440,7 +440,7 @@ Returns an entity type.  Requires READ_RETENTION_POLICY for the PRESET Retention
 import {
     EntityApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new EntityApi(configuration);
@@ -497,7 +497,7 @@ Returns a list of entity types.  Requires READ_ENTITY for both CUSTOM and PRESET
 import {
     EntityApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new EntityApi(configuration);
@@ -558,7 +558,7 @@ import {
     EntityApi,
     Configuration,
     SetEntityRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new EntityApi(configuration);
@@ -626,7 +626,7 @@ import {
     EntityApi,
     Configuration,
     SetEntityTypeRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new EntityApi(configuration);
@@ -688,7 +688,7 @@ import {
     EntityApi,
     Configuration,
     UpdateEntityRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new EntityApi(configuration);

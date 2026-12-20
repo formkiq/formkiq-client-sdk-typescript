@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddSystemInferenceModelAgreementRequest } from 'formkiq-client-sdk-typescript';
+import { AddSystemInferenceModelAgreementRequest } from '@formkiq/client-sdk-typescript';
 
 const instance: AddSystemInferenceModelAgreementRequest = {
     modelId,

@@ -14,7 +14,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { MetadataExtraction } from 'formkiq-client-sdk-typescript';
+import { MetadataExtraction } from '@formkiq/client-sdk-typescript';
 
 const instance: MetadataExtraction = {
     llmPromptEntityName,

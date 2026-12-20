@@ -36,7 +36,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocusignTextTab } from 'formkiq-client-sdk-typescript';
+import { DocusignTextTab } from '@formkiq/client-sdk-typescript';
 
 const instance: DocusignTextTab = {
     anchorString,

@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddUser } from 'formkiq-client-sdk-typescript';
+import { AddUser } from '@formkiq/client-sdk-typescript';
 
 const instance: AddUser = {
     username,

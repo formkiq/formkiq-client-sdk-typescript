@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocumentsCompressResponse } from 'formkiq-client-sdk-typescript';
+import { DocumentsCompressResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: DocumentsCompressResponse = {
     downloadUrl,

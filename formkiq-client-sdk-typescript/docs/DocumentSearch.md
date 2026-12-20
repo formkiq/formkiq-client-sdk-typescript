@@ -19,7 +19,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocumentSearch } from 'formkiq-client-sdk-typescript';
+import { DocumentSearch } from '@formkiq/client-sdk-typescript';
 
 const instance: DocumentSearch = {
     text,

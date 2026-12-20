@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { GoogleConfig } from 'formkiq-client-sdk-typescript';
+import { GoogleConfig } from '@formkiq/client-sdk-typescript';
 
 const instance: GoogleConfig = {
     workloadIdentityAudience,

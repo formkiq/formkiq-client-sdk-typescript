@@ -17,7 +17,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocumentSearchMatchAttribute } from 'formkiq-client-sdk-typescript';
+import { DocumentSearchMatchAttribute } from '@formkiq/client-sdk-typescript';
 
 const instance: DocumentSearchMatchAttribute = {
     key,

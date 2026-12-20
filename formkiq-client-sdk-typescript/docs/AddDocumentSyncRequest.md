@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddDocumentSyncRequest } from 'formkiq-client-sdk-typescript';
+import { AddDocumentSyncRequest } from '@formkiq/client-sdk-typescript';
 
 const instance: AddDocumentSyncRequest = {
     sync,

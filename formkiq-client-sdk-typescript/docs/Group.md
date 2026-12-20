@@ -13,7 +13,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { Group } from 'formkiq-client-sdk-typescript';
+import { Group } from '@formkiq/client-sdk-typescript';
 
 const instance: Group = {
     name,

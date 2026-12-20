@@ -13,7 +13,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddDocumentMetadata } from 'formkiq-client-sdk-typescript';
+import { AddDocumentMetadata } from '@formkiq/client-sdk-typescript';
 
 const instance: AddDocumentMetadata = {
     key,

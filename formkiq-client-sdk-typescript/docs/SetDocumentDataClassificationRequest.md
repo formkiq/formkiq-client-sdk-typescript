@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { SetDocumentDataClassificationRequest } from 'formkiq-client-sdk-typescript';
+import { SetDocumentDataClassificationRequest } from '@formkiq/client-sdk-typescript';
 
 const instance: SetDocumentDataClassificationRequest = {
     llmPromptEntityName,

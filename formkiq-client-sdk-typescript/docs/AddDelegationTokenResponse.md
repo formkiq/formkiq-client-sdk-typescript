@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddDelegationTokenResponse } from 'formkiq-client-sdk-typescript';
+import { AddDelegationTokenResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: AddDelegationTokenResponse = {
     headerName,

@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AttributeSchemaCompositeKey } from 'formkiq-client-sdk-typescript';
+import { AttributeSchemaCompositeKey } from '@formkiq/client-sdk-typescript';
 
 const instance: AttributeSchemaCompositeKey = {
     attributeKeys,

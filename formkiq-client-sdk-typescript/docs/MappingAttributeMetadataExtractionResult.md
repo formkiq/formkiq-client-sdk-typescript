@@ -13,7 +13,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { MappingAttributeMetadataExtractionResult } from 'formkiq-client-sdk-typescript';
+import { MappingAttributeMetadataExtractionResult } from '@formkiq/client-sdk-typescript';
 
 const instance: MappingAttributeMetadataExtractionResult = {
     attributeKey,

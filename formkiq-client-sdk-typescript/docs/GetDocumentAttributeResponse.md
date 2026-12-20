@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { GetDocumentAttributeResponse } from 'formkiq-client-sdk-typescript';
+import { GetDocumentAttributeResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: GetDocumentAttributeResponse = {
     attribute,

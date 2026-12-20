@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { SetFolderPermissionsRequest } from 'formkiq-client-sdk-typescript';
+import { SetFolderPermissionsRequest } from '@formkiq/client-sdk-typescript';
 
 const instance: SetFolderPermissionsRequest = {
     path,

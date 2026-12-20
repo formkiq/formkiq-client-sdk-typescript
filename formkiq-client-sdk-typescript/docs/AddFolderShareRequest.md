@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddFolderShareRequest } from 'formkiq-client-sdk-typescript';
+import { AddFolderShareRequest } from '@formkiq/client-sdk-typescript';
 
 const instance: AddFolderShareRequest = {
     share,

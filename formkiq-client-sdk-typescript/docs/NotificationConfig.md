@@ -12,7 +12,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { NotificationConfig } from 'formkiq-client-sdk-typescript';
+import { NotificationConfig } from '@formkiq/client-sdk-typescript';
 
 const instance: NotificationConfig = {
     email,

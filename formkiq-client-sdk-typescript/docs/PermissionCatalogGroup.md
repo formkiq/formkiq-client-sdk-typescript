@@ -12,7 +12,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { PermissionCatalogGroup } from 'formkiq-client-sdk-typescript';
+import { PermissionCatalogGroup } from '@formkiq/client-sdk-typescript';
 
 const instance: PermissionCatalogGroup = {
     name,

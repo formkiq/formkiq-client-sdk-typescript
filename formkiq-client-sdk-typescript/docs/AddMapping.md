@@ -13,7 +13,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddMapping } from 'formkiq-client-sdk-typescript';
+import { AddMapping } from '@formkiq/client-sdk-typescript';
 
 const instance: AddMapping = {
     name,

@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddDocumentAiResponse } from 'formkiq-client-sdk-typescript';
+import { AddDocumentAiResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: AddDocumentAiResponse = {
     systemPrompt,

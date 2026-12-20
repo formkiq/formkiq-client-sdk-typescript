@@ -12,7 +12,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { GetFoldersResponse } from 'formkiq-client-sdk-typescript';
+import { GetFoldersResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: GetFoldersResponse = {
     next,

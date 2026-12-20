@@ -12,7 +12,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddLocaleResourceInterfaceItem } from 'formkiq-client-sdk-typescript';
+import { AddLocaleResourceInterfaceItem } from '@formkiq/client-sdk-typescript';
 
 const instance: AddLocaleResourceInterfaceItem = {
     itemType,

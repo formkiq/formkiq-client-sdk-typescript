@@ -15,7 +15,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { WebhookTag } from 'formkiq-client-sdk-typescript';
+import { WebhookTag } from '@formkiq/client-sdk-typescript';
 
 const instance: WebhookTag = {
     insertedDate,

@@ -12,7 +12,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { MappingAttributeDataClassification } from 'formkiq-client-sdk-typescript';
+import { MappingAttributeDataClassification } from '@formkiq/client-sdk-typescript';
 
 const instance: MappingAttributeDataClassification = {
     attributeKey,

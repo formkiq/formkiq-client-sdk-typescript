@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocumentCertificationAwsSecretsManager } from 'formkiq-client-sdk-typescript';
+import { DocumentCertificationAwsSecretsManager } from '@formkiq/client-sdk-typescript';
 
 const instance: DocumentCertificationAwsSecretsManager = {
     certificateArn,

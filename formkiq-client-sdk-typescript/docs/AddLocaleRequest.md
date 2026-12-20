@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddLocaleRequest } from 'formkiq-client-sdk-typescript';
+import { AddLocaleRequest } from '@formkiq/client-sdk-typescript';
 
 const instance: AddLocaleRequest = {
     locale,

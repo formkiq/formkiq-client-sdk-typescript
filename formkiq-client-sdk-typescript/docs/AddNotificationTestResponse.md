@@ -5,12 +5,12 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**message** | **string** | Queueing result | [default to undefined]
+**message** | **string** | Provider acceptance message | [default to undefined]
 
 ## Example
 
 ```typescript
-import { AddNotificationTestResponse } from 'formkiq-client-sdk-typescript';
+import { AddNotificationTestResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: AddNotificationTestResponse = {
     message,

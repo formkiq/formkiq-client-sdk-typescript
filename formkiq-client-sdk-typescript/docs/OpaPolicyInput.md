@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { OpaPolicyInput } from 'formkiq-client-sdk-typescript';
+import { OpaPolicyInput } from '@formkiq/client-sdk-typescript';
 
 const instance: OpaPolicyInput = {
     httpMethod,

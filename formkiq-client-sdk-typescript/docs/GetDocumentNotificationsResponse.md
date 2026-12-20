@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { GetDocumentNotificationsResponse } from 'formkiq-client-sdk-typescript';
+import { GetDocumentNotificationsResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: GetDocumentNotificationsResponse = {
     next,

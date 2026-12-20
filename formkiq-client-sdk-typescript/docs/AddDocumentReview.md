@@ -16,7 +16,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddDocumentReview } from 'formkiq-client-sdk-typescript';
+import { AddDocumentReview } from '@formkiq/client-sdk-typescript';
 
 const instance: AddDocumentReview = {
     reviewCategory,

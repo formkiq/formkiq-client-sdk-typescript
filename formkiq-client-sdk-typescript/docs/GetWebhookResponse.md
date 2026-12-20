@@ -17,7 +17,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { GetWebhookResponse } from 'formkiq-client-sdk-typescript';
+import { GetWebhookResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: GetWebhookResponse = {
     siteId,

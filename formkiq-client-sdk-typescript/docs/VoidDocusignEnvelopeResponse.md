@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { VoidDocusignEnvelopeResponse } from 'formkiq-client-sdk-typescript';
+import { VoidDocusignEnvelopeResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: VoidDocusignEnvelopeResponse = {
     envelopeId,

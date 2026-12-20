@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { GetWorkflowDocumentsResponse } from 'formkiq-client-sdk-typescript';
+import { GetWorkflowDocumentsResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: GetWorkflowDocumentsResponse = {
     next,

@@ -18,7 +18,7 @@ Get PDF details  File must have been uploaded previously using the GET /objects/
 import {
     ExamineObjectsApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new ExamineObjectsApi(configuration);
@@ -72,7 +72,7 @@ Get Signed URL for PDF Object Upload of a document to be examined by calling GET
 import {
     ExamineObjectsApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new ExamineObjectsApi(configuration);

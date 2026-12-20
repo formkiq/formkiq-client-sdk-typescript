@@ -12,7 +12,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { SetGroupPermissionsRequest } from 'formkiq-client-sdk-typescript';
+import { SetGroupPermissionsRequest } from '@formkiq/client-sdk-typescript';
 
 const instance: SetGroupPermissionsRequest = {
     roleType,

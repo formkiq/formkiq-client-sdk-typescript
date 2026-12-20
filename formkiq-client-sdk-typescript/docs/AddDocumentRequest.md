@@ -27,7 +27,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddDocumentRequest } from 'formkiq-client-sdk-typescript';
+import { AddDocumentRequest } from '@formkiq/client-sdk-typescript';
 
 const instance: AddDocumentRequest = {
     documentId,

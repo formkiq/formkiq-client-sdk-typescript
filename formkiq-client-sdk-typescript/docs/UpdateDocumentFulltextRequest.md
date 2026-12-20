@@ -22,7 +22,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { UpdateDocumentFulltextRequest } from 'formkiq-client-sdk-typescript';
+import { UpdateDocumentFulltextRequest } from '@formkiq/client-sdk-typescript';
 
 const instance: UpdateDocumentFulltextRequest = {
     contentType,

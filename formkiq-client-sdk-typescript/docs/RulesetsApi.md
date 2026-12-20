@@ -27,7 +27,7 @@ import {
     RulesetsApi,
     Configuration,
     AddRuleRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new RulesetsApi(configuration);
@@ -86,7 +86,7 @@ import {
     RulesetsApi,
     Configuration,
     AddRulesetRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new RulesetsApi(configuration);
@@ -141,7 +141,7 @@ Delete Rule; available as an Add-On Module
 import {
     RulesetsApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new RulesetsApi(configuration);
@@ -198,7 +198,7 @@ Delete Ruleset; available as an Add-On Module
 import {
     RulesetsApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new RulesetsApi(configuration);
@@ -252,7 +252,7 @@ Returns a rule in a ruleset; available as an Add-On Module
 import {
     RulesetsApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new RulesetsApi(configuration);
@@ -309,7 +309,7 @@ Returns a list of rules in a ruleset; available as an Add-On Module
 import {
     RulesetsApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new RulesetsApi(configuration);
@@ -369,7 +369,7 @@ Get a rule sets; available as an Add-On Module
 import {
     RulesetsApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new RulesetsApi(configuration);
@@ -423,7 +423,7 @@ Returns a list of rule sets; available as an Add-On Module
 import {
     RulesetsApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new RulesetsApi(configuration);
@@ -481,7 +481,7 @@ import {
     RulesetsApi,
     Configuration,
     UpdateRuleRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new RulesetsApi(configuration);
@@ -543,7 +543,7 @@ import {
     RulesetsApi,
     Configuration,
     UpdateRulesetRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new RulesetsApi(configuration);

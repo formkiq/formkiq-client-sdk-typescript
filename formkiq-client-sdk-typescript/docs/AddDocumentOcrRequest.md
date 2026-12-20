@@ -15,7 +15,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddDocumentOcrRequest } from 'formkiq-client-sdk-typescript';
+import { AddDocumentOcrRequest } from '@formkiq/client-sdk-typescript';
 
 const instance: AddDocumentOcrRequest = {
     textractQueries,

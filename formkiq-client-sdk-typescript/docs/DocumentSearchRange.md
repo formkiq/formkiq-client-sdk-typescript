@@ -12,7 +12,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocumentSearchRange } from 'formkiq-client-sdk-typescript';
+import { DocumentSearchRange } from '@formkiq/client-sdk-typescript';
 
 const instance: DocumentSearchRange = {
     start,

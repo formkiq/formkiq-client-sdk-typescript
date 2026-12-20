@@ -22,7 +22,7 @@ import {
     MappingsApi,
     Configuration,
     AddMappingRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new MappingsApi(configuration);
@@ -77,7 +77,7 @@ Delete Mapping; available as an Add-On Module
 import {
     MappingsApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new MappingsApi(configuration);
@@ -131,7 +131,7 @@ Get a mapping; available as an Add-On Module
 import {
     MappingsApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new MappingsApi(configuration);
@@ -185,7 +185,7 @@ Returns a list of mappings; available as an Add-On Module
 import {
     MappingsApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new MappingsApi(configuration);
@@ -243,7 +243,7 @@ import {
     MappingsApi,
     Configuration,
     SetMappingRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new MappingsApi(configuration);

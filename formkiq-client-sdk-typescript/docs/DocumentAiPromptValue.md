@@ -13,7 +13,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocumentAiPromptValue } from 'formkiq-client-sdk-typescript';
+import { DocumentAiPromptValue } from '@formkiq/client-sdk-typescript';
 
 const instance: DocumentAiPromptValue = {
     resultType,

@@ -19,7 +19,7 @@ import {
     DocumentGenerationApi,
     Configuration,
     AddDocumentCertificationRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentGenerationApi(configuration);
@@ -81,7 +81,7 @@ import {
     DocumentGenerationApi,
     Configuration,
     AddDocumentGenerateRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentGenerationApi(configuration);

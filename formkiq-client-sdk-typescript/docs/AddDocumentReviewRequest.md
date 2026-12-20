@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddDocumentReviewRequest } from 'formkiq-client-sdk-typescript';
+import { AddDocumentReviewRequest } from '@formkiq/client-sdk-typescript';
 
 const instance: AddDocumentReviewRequest = {
     review,

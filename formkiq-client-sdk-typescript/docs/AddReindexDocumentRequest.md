@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddReindexDocumentRequest } from 'formkiq-client-sdk-typescript';
+import { AddReindexDocumentRequest } from '@formkiq/client-sdk-typescript';
 
 const instance: AddReindexDocumentRequest = {
     target,

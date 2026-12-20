@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddRuleResponse } from 'formkiq-client-sdk-typescript';
+import { AddRuleResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: AddRuleResponse = {
     ruleId,

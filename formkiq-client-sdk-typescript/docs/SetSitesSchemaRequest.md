@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { SetSitesSchemaRequest } from 'formkiq-client-sdk-typescript';
+import { SetSitesSchemaRequest } from '@formkiq/client-sdk-typescript';
 
 const instance: SetSitesSchemaRequest = {
     name,

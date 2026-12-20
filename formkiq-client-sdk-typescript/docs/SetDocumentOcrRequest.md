@@ -12,7 +12,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { SetDocumentOcrRequest } from 'formkiq-client-sdk-typescript';
+import { SetDocumentOcrRequest } from '@formkiq/client-sdk-typescript';
 
 const instance: SetDocumentOcrRequest = {
     contentType,

@@ -19,7 +19,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { GetDocusignEnvelopeResponse } from 'formkiq-client-sdk-typescript';
+import { GetDocusignEnvelopeResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: GetDocusignEnvelopeResponse = {
     envelopeId,

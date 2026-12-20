@@ -20,7 +20,7 @@ import {
     DocumentSharesApi,
     Configuration,
     AddFolderShareRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentSharesApi(configuration);
@@ -78,7 +78,7 @@ Delete a specific document share; available as an Add-On Module
 import {
     DocumentSharesApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentSharesApi(configuration);
@@ -129,7 +129,7 @@ Get a listing of user folder/document shares; available as an Add-On Module
 import {
     DocumentSharesApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentSharesApi(configuration);

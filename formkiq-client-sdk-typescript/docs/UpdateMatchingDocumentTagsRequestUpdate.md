@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { UpdateMatchingDocumentTagsRequestUpdate } from 'formkiq-client-sdk-typescript';
+import { UpdateMatchingDocumentTagsRequestUpdate } from '@formkiq/client-sdk-typescript';
 
 const instance: UpdateMatchingDocumentTagsRequestUpdate = {
     tags,

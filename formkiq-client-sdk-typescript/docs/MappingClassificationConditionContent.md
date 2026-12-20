@@ -13,7 +13,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { MappingClassificationConditionContent } from 'formkiq-client-sdk-typescript';
+import { MappingClassificationConditionContent } from '@formkiq/client-sdk-typescript';
 
 const instance: MappingClassificationConditionContent = {
     sourceType,

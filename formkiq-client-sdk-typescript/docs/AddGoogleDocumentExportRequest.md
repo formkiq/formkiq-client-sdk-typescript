@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddGoogleDocumentExportRequest } from 'formkiq-client-sdk-typescript';
+import { AddGoogleDocumentExportRequest } from '@formkiq/client-sdk-typescript';
 
 const instance: AddGoogleDocumentExportRequest = {
     path,

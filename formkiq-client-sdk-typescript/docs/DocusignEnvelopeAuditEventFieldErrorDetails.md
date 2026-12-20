@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocusignEnvelopeAuditEventFieldErrorDetails } from 'formkiq-client-sdk-typescript';
+import { DocusignEnvelopeAuditEventFieldErrorDetails } from '@formkiq/client-sdk-typescript';
 
 const instance: DocusignEnvelopeAuditEventFieldErrorDetails = {
     errorCode,

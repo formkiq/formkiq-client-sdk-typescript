@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocumentConfig } from 'formkiq-client-sdk-typescript';
+import { DocumentConfig } from '@formkiq/client-sdk-typescript';
 
 const instance: DocumentConfig = {
     contentTypes,

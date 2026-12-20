@@ -23,7 +23,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocusignInitialHereTab } from 'formkiq-client-sdk-typescript';
+import { DocusignInitialHereTab } from '@formkiq/client-sdk-typescript';
 
 const instance: DocusignInitialHereTab = {
     anchorString,

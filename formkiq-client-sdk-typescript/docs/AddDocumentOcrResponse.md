@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddDocumentOcrResponse } from 'formkiq-client-sdk-typescript';
+import { AddDocumentOcrResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: AddDocumentOcrResponse = {
     message,

@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddFolderPermission } from 'formkiq-client-sdk-typescript';
+import { AddFolderPermission } from '@formkiq/client-sdk-typescript';
 
 const instance: AddFolderPermission = {
     roleName,

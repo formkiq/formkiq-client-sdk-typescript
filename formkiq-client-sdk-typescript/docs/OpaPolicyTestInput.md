@@ -14,7 +14,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { OpaPolicyTestInput } from 'formkiq-client-sdk-typescript';
+import { OpaPolicyTestInput } from '@formkiq/client-sdk-typescript';
 
 const instance: OpaPolicyTestInput = {
     resource,

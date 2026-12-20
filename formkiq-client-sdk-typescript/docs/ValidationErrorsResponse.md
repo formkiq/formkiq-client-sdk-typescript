@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { ValidationErrorsResponse } from 'formkiq-client-sdk-typescript';
+import { ValidationErrorsResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: ValidationErrorsResponse = {
     errors,

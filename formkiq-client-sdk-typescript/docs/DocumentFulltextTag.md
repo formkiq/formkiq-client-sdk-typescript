@@ -12,7 +12,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocumentFulltextTag } from 'formkiq-client-sdk-typescript';
+import { DocumentFulltextTag } from '@formkiq/client-sdk-typescript';
 
 const instance: DocumentFulltextTag = {
     eq,

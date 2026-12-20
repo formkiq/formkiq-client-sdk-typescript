@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddDocumentAttributeClassification } from 'formkiq-client-sdk-typescript';
+import { AddDocumentAttributeClassification } from '@formkiq/client-sdk-typescript';
 
 const instance: AddDocumentAttributeClassification = {
     classificationId,

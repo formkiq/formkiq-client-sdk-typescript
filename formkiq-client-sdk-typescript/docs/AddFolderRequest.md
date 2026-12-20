@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddFolderRequest } from 'formkiq-client-sdk-typescript';
+import { AddFolderRequest } from '@formkiq/client-sdk-typescript';
 
 const instance: AddFolderRequest = {
     path,

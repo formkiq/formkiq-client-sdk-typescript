@@ -12,7 +12,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocumentCertification } from 'formkiq-client-sdk-typescript';
+import { DocumentCertification } from '@formkiq/client-sdk-typescript';
 
 const instance: DocumentCertification = {
     alias,

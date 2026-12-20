@@ -22,7 +22,7 @@ Delete OPA Access Policy Items
 import {
     AccessControlApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new AccessControlApi(configuration);
@@ -73,7 +73,7 @@ Returns a list of OPA Access Policies, can only be requested with ADMIN privileg
 import {
     AccessControlApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new AccessControlApi(configuration);
@@ -117,7 +117,7 @@ Returns OPA Access Policy, can only be requested with ADMIN privileges
 import {
     AccessControlApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new AccessControlApi(configuration);
@@ -168,7 +168,7 @@ Returns OPA Access Policy Items, can only be requested with ADMIN privileges
 import {
     AccessControlApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new AccessControlApi(configuration);
@@ -220,7 +220,7 @@ import {
     AccessControlApi,
     Configuration,
     SetOpaAccessPolicyItemsRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new AccessControlApi(configuration);
@@ -276,7 +276,7 @@ import {
     AccessControlApi,
     Configuration,
     TestOpaAccessPolicyRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new AccessControlApi(configuration);

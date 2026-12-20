@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { GetOpenSearchSnapshotResponse } from 'formkiq-client-sdk-typescript';
+import { GetOpenSearchSnapshotResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: GetOpenSearchSnapshotResponse = {
     snapshots,

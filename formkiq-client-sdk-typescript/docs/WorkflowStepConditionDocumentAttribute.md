@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { WorkflowStepConditionDocumentAttribute } from 'formkiq-client-sdk-typescript';
+import { WorkflowStepConditionDocumentAttribute } from '@formkiq/client-sdk-typescript';
 
 const instance: WorkflowStepConditionDocumentAttribute = {
     attributeKey,

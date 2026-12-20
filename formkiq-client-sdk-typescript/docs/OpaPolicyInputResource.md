@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { OpaPolicyInputResource } from 'formkiq-client-sdk-typescript';
+import { OpaPolicyInputResource } from '@formkiq/client-sdk-typescript';
 
 const instance: OpaPolicyInputResource = {
     _in,

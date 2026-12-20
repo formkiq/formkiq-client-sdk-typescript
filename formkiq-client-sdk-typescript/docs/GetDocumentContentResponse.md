@@ -13,7 +13,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { GetDocumentContentResponse } from 'formkiq-client-sdk-typescript';
+import { GetDocumentContentResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: GetDocumentContentResponse = {
     content,

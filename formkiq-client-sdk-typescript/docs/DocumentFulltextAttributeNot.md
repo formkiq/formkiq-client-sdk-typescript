@@ -9,7 +9,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocumentFulltextAttributeNot } from 'formkiq-client-sdk-typescript';
+import { DocumentFulltextAttributeNot } from '@formkiq/client-sdk-typescript';
 
 const instance: DocumentFulltextAttributeNot = {
 };

@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DelegationTokenPrincipal } from 'formkiq-client-sdk-typescript';
+import { DelegationTokenPrincipal } from '@formkiq/client-sdk-typescript';
 
 const instance: DelegationTokenPrincipal = {
     username,

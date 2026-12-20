@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { MoveFolderResponse } from 'formkiq-client-sdk-typescript';
+import { MoveFolderResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: MoveFolderResponse = {
     message,

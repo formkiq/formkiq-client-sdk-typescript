@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddDocusignEnvelopeRemindersResponse } from 'formkiq-client-sdk-typescript';
+import { AddDocusignEnvelopeRemindersResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: AddDocusignEnvelopeRemindersResponse = {
     recipients,

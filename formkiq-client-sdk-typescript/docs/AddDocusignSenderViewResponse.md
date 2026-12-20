@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddDocusignSenderViewResponse } from 'formkiq-client-sdk-typescript';
+import { AddDocusignSenderViewResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: AddDocusignSenderViewResponse = {
     viewUrl,

@@ -9,7 +9,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocumentSearchAttributeNot } from 'formkiq-client-sdk-typescript';
+import { DocumentSearchAttributeNot } from '@formkiq/client-sdk-typescript';
 
 const instance: DocumentSearchAttributeNot = {
 };

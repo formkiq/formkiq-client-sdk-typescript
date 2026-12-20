@@ -12,7 +12,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocusignReminderRecipient } from 'formkiq-client-sdk-typescript';
+import { DocusignReminderRecipient } from '@formkiq/client-sdk-typescript';
 
 const instance: DocusignReminderRecipient = {
     recipientId,

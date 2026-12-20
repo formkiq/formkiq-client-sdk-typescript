@@ -15,7 +15,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocumentAiPromptNamedResult } from 'formkiq-client-sdk-typescript';
+import { DocumentAiPromptNamedResult } from '@formkiq/client-sdk-typescript';
 
 const instance: DocumentAiPromptNamedResult = {
     llmPromptEntityName,

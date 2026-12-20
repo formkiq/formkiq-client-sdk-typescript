@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { ActivityDelegation } from 'formkiq-client-sdk-typescript';
+import { ActivityDelegation } from '@formkiq/client-sdk-typescript';
 
 const instance: ActivityDelegation = {
     usedByUserId,

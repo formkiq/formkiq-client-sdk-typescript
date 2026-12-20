@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { GetSystemInferenceModelsResponse } from 'formkiq-client-sdk-typescript';
+import { GetSystemInferenceModelsResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: GetSystemInferenceModelsResponse = {
     inferenceModels,

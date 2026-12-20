@@ -15,6 +15,8 @@ Name | Type | Description | Notes
 **userId** | **string** | User who added document | [optional] [default to undefined]
 **delegation** | [**ActivityDelegation**](ActivityDelegation.md) |  | [optional] [default to undefined]
 **documentId** | **any** | Document Identifier | [optional] [default to undefined]
+**slug** | **string** | Slug of the document ShortLink created by this activity. | [optional] [default to undefined]
+**versionKey** | **string** | Pinned document version selected when creating the document ShortLink, when applicable. | [optional] [default to undefined]
 **artifactId** | **any** | Document Artifact Identifier | [optional] [default to undefined]
 **attributeKey** | **any** | Document Attribute Key | [optional] [default to undefined]
 **entityTypeId** | **string** | Entity Type Identifier | [optional] [default to undefined]
@@ -35,7 +37,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { Activity } from 'formkiq-client-sdk-typescript';
+import { Activity } from '@formkiq/client-sdk-typescript';
 
 const instance: Activity = {
     resource,
@@ -48,6 +50,8 @@ const instance: Activity = {
     userId,
     delegation,
     documentId,
+    slug,
+    versionKey,
     artifactId,
     attributeKey,
     entityTypeId,

@@ -20,7 +20,7 @@ import {
     DocumentNotificationsApi,
     Configuration,
     AddDocumentNotificationRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentNotificationsApi(configuration);
@@ -81,7 +81,7 @@ Get notifications attached to a document or one of its artifacts
 import {
     DocumentNotificationsApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentNotificationsApi(configuration);
@@ -144,7 +144,7 @@ Retrieve notifications where the authenticated user\'s email is a CC or BCC reci
 import {
     DocumentNotificationsApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentNotificationsApi(configuration);

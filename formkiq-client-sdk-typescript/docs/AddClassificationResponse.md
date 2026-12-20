@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddClassificationResponse } from 'formkiq-client-sdk-typescript';
+import { AddClassificationResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: AddClassificationResponse = {
     classificationId,

@@ -17,7 +17,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddAttributeSchemaRequired } from 'formkiq-client-sdk-typescript';
+import { AddAttributeSchemaRequired } from '@formkiq/client-sdk-typescript';
 
 const instance: AddAttributeSchemaRequired = {
     defaultEntityTypeId,

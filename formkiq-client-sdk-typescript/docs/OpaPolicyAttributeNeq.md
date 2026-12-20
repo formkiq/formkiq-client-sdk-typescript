@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { OpaPolicyAttributeNeq } from 'formkiq-client-sdk-typescript';
+import { OpaPolicyAttributeNeq } from '@formkiq/client-sdk-typescript';
 
 const instance: OpaPolicyAttributeNeq = {
     stringValue,

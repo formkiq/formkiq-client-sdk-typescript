@@ -13,7 +13,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { SystemInferenceModelInvocation } from 'formkiq-client-sdk-typescript';
+import { SystemInferenceModelInvocation } from '@formkiq/client-sdk-typescript';
 
 const instance: SystemInferenceModelInvocation = {
     modelId,

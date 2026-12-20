@@ -21,7 +21,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { OpenSearchSnapshot } from 'formkiq-client-sdk-typescript';
+import { OpenSearchSnapshot } from '@formkiq/client-sdk-typescript';
 
 const instance: OpenSearchSnapshot = {
     snapshot,

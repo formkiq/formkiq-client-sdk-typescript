@@ -21,7 +21,7 @@ import {
     DocumentOCRApi,
     Configuration,
     AddDocumentOcrRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentOCRApi(configuration);
@@ -81,7 +81,7 @@ Delete a document\'s optical character recognition (OCR) result, if exists;   Te
 import {
     DocumentOCRApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentOCRApi(configuration);
@@ -138,7 +138,7 @@ Get a document\'s optical character recognition (OCR) result, if exists;   Tesse
 import {
     DocumentOCRApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentOCRApi(configuration);
@@ -208,7 +208,7 @@ import {
     DocumentOCRApi,
     Configuration,
     SetDocumentOcrRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentOCRApi(configuration);

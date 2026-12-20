@@ -16,7 +16,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { FulltextAttribute } from 'formkiq-client-sdk-typescript';
+import { FulltextAttribute } from '@formkiq/client-sdk-typescript';
 
 const instance: FulltextAttribute = {
     insertedDate,

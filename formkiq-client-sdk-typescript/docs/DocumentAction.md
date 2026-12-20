@@ -23,7 +23,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocumentAction } from 'formkiq-client-sdk-typescript';
+import { DocumentAction } from '@formkiq/client-sdk-typescript';
 
 const instance: DocumentAction = {
     status,

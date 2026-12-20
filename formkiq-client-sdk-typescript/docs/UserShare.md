@@ -17,7 +17,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { UserShare } from 'formkiq-client-sdk-typescript';
+import { UserShare } from '@formkiq/client-sdk-typescript';
 
 const instance: UserShare = {
     group,

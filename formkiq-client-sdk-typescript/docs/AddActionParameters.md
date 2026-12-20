@@ -35,7 +35,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddActionParameters } from 'formkiq-client-sdk-typescript';
+import { AddActionParameters } from '@formkiq/client-sdk-typescript';
 
 const instance: AddActionParameters = {
     ocrTextractQueries,

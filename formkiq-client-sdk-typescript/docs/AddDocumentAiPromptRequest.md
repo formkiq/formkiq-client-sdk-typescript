@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddDocumentAiPromptRequest } from 'formkiq-client-sdk-typescript';
+import { AddDocumentAiPromptRequest } from '@formkiq/client-sdk-typescript';
 
 const instance: AddDocumentAiPromptRequest = {
     modelId,

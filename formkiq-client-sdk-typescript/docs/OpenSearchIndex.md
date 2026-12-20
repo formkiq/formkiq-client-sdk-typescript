@@ -15,7 +15,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { OpenSearchIndex } from 'formkiq-client-sdk-typescript';
+import { OpenSearchIndex } from '@formkiq/client-sdk-typescript';
 
 const instance: OpenSearchIndex = {
     numberOfReplicas,

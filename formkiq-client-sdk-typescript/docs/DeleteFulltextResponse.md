@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DeleteFulltextResponse } from 'formkiq-client-sdk-typescript';
+import { DeleteFulltextResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: DeleteFulltextResponse = {
     message,

@@ -18,7 +18,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocumentNotification } from 'formkiq-client-sdk-typescript';
+import { DocumentNotification } from '@formkiq/client-sdk-typescript';
 
 const instance: DocumentNotification = {
     entityTypeId,

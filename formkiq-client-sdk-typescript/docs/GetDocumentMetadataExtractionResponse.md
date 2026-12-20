@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { GetDocumentMetadataExtractionResponse } from 'formkiq-client-sdk-typescript';
+import { GetDocumentMetadataExtractionResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: GetDocumentMetadataExtractionResponse = {
     next,

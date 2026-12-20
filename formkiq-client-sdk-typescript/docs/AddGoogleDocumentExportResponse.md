@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddGoogleDocumentExportResponse } from 'formkiq-client-sdk-typescript';
+import { AddGoogleDocumentExportResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: AddGoogleDocumentExportResponse = {
     documentId,

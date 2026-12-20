@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { OpenSearchAlias } from 'formkiq-client-sdk-typescript';
+import { OpenSearchAlias } from '@formkiq/client-sdk-typescript';
 
 const instance: OpenSearchAlias = {
     name,

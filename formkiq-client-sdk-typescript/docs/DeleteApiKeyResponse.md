@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DeleteApiKeyResponse } from 'formkiq-client-sdk-typescript';
+import { DeleteApiKeyResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: DeleteApiKeyResponse = {
     message,

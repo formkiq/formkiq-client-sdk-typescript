@@ -14,7 +14,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { MappingAttributeManual } from 'formkiq-client-sdk-typescript';
+import { MappingAttributeManual } from '@formkiq/client-sdk-typescript';
 
 const instance: MappingAttributeManual = {
     attributeKey,

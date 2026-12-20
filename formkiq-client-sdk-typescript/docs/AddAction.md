@@ -12,7 +12,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddAction } from 'formkiq-client-sdk-typescript';
+import { AddAction } from '@formkiq/client-sdk-typescript';
 
 const instance: AddAction = {
     type,

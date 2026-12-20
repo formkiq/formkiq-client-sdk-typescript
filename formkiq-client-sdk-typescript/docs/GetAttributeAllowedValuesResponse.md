@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { GetAttributeAllowedValuesResponse } from 'formkiq-client-sdk-typescript';
+import { GetAttributeAllowedValuesResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: GetAttributeAllowedValuesResponse = {
     allowedValues,

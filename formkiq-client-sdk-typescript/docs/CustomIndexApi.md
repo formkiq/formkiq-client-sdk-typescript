@@ -19,7 +19,7 @@ Perform a delete on the Folder Index.  When deleting a file from the \"folder\" 
 import {
     CustomIndexApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new CustomIndexApi(configuration);
@@ -78,7 +78,7 @@ import {
     CustomIndexApi,
     Configuration,
     IndexFolderMoveRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new CustomIndexApi(configuration);
@@ -137,7 +137,7 @@ import {
     CustomIndexApi,
     Configuration,
     IndexSearchRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new CustomIndexApi(configuration);

@@ -12,7 +12,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddWebhookTagRequest } from 'formkiq-client-sdk-typescript';
+import { AddWebhookTagRequest } from '@formkiq/client-sdk-typescript';
 
 const instance: AddWebhookTagRequest = {
     value,

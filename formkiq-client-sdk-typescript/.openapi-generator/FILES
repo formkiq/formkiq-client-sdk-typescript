@@ -1,5 +1,6 @@
 .gitignore
 .npmignore
+.openapi-generator-ignore
 README.md
 api.ts
 base.ts
@@ -67,6 +68,7 @@ docs/AddDocumentWorkflowDecisionsResponse.md
 docs/AddDocumentWorkflowRequest.md
 docs/AddDocumentWorkflowResponse.md
 docs/AddDocusignEnvelopeRemindersRequest.md
+docs/AddDocusignEnvelopeRemindersRequestRecipientIdsInner.md
 docs/AddDocusignEnvelopeRemindersResponse.md
 docs/AddDocusignEnvelopesRequest.md
 docs/AddDocusignEnvelopesResponse.md
@@ -128,6 +130,7 @@ docs/AddWorkflowResponse.md
 docs/AddWorkflowStep.md
 docs/AddWorkflowStepDecision.md
 docs/AddWorkflowStepQueue.md
+docs/AdditionalDocusignConfig.md
 docs/AdvancedDocumentSearchApi.md
 docs/ApiKey.md
 docs/ApiPermission.md
@@ -226,6 +229,7 @@ docs/DocumentSearchResponse.md
 docs/DocumentSearchTag.md
 docs/DocumentSearchTags.md
 docs/DocumentSharesApi.md
+docs/DocumentShortlink.md
 docs/DocumentSync.md
 docs/DocumentSyncService.md
 docs/DocumentSyncStatus.md
@@ -343,6 +347,7 @@ docs/GetRuleResponse.md
 docs/GetRulesResponse.md
 docs/GetRulesetResponse.md
 docs/GetRulesetsResponse.md
+docs/GetShortlinksResponse.md
 docs/GetSiteGroupResponse.md
 docs/GetSiteGroupsResponse.md
 docs/GetSitesResponse.md
@@ -412,6 +417,7 @@ docs/NotificationConfig.md
 docs/NotificationEmailProvider.md
 docs/NotificationEmailSmtpConfig.md
 docs/NotificationEmailSmtpConnectionSecurity.md
+docs/NotificationTestErrorResponse.md
 docs/NumberingSequence.md
 docs/NumberingSequenceReset.md
 docs/OcrConfig.md
@@ -505,6 +511,8 @@ docs/SetResponse.md
 docs/SetSchemaAttributes.md
 docs/SetSitesSchemaRequest.md
 docs/SetWorkflowRequest.md
+docs/Shortlink.md
+docs/ShortlinkDocumentTarget.md
 docs/ShortlinksApi.md
 docs/Site.md
 docs/SiteConfig.md
@@ -541,6 +549,7 @@ docs/UpdateRuleResponse.md
 docs/UpdateRuleset.md
 docs/UpdateRulesetRequest.md
 docs/UpdateRulesetResponse.md
+docs/UpdateShortlinkRequest.md
 docs/UpdateSite.md
 docs/UpdateSiteRequest.md
 docs/UpdateSystemConfigurationRequest.md

@@ -14,7 +14,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { MappingClassificationConditionDataClassification } from 'formkiq-client-sdk-typescript';
+import { MappingClassificationConditionDataClassification } from '@formkiq/client-sdk-typescript';
 
 const instance: MappingClassificationConditionDataClassification = {
     sourceType,

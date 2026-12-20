@@ -13,7 +13,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocusignSignerReadyToSignNotification } from 'formkiq-client-sdk-typescript';
+import { DocusignSignerReadyToSignNotification } from '@formkiq/client-sdk-typescript';
 
 const instance: DocusignSignerReadyToSignNotification = {
     notificationType,

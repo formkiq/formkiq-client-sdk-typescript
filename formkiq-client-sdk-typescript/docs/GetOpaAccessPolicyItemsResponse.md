@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { GetOpaAccessPolicyItemsResponse } from 'formkiq-client-sdk-typescript';
+import { GetOpaAccessPolicyItemsResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: GetOpaAccessPolicyItemsResponse = {
     policyItems,

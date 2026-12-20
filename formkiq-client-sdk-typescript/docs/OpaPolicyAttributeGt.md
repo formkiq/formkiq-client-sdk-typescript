@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { OpaPolicyAttributeGt } from 'formkiq-client-sdk-typescript';
+import { OpaPolicyAttributeGt } from '@formkiq/client-sdk-typescript';
 
 const instance: OpaPolicyAttributeGt = {
     numberValue,

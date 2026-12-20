@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { CleanupOpenSearchSnapshotRepositoryResponse } from 'formkiq-client-sdk-typescript';
+import { CleanupOpenSearchSnapshotRepositoryResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: CleanupOpenSearchSnapshotRepositoryResponse = {
     message,

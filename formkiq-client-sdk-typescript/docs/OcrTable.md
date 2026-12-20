@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { OcrTable } from 'formkiq-client-sdk-typescript';
+import { OcrTable } from '@formkiq/client-sdk-typescript';
 
 const instance: OcrTable = {
     headers,

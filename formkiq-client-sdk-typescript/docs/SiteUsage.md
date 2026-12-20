@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { SiteUsage } from 'formkiq-client-sdk-typescript';
+import { SiteUsage } from '@formkiq/client-sdk-typescript';
 
 const instance: SiteUsage = {
     documentCount,

@@ -18,7 +18,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocusignSigner } from 'formkiq-client-sdk-typescript';
+import { DocusignSigner } from '@formkiq/client-sdk-typescript';
 
 const instance: DocusignSigner = {
     name,

@@ -15,7 +15,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { Rule } from 'formkiq-client-sdk-typescript';
+import { Rule } from '@formkiq/client-sdk-typescript';
 
 const instance: Rule = {
     ruleId,

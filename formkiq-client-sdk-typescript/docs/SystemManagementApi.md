@@ -65,7 +65,7 @@ import {
     SystemManagementApi,
     Configuration,
     AddApiKeyRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -120,7 +120,7 @@ import {
     SystemManagementApi,
     Configuration,
     AddLocaleRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -175,7 +175,7 @@ import {
     SystemManagementApi,
     Configuration,
     AddLocaleResourceItemRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -224,7 +224,7 @@ No authorization required
 # **addNotificationTest**
 > AddNotificationTestResponse addNotificationTest(addNotificationTestRequest)
 
-Queues a test email using the site\'s saved notification configuration
+Submit one email using the site\'s latest saved SMTP or SES configuration. Requires site administrator access. A 200 response confirms provider acceptance, not inbox delivery. This replaces the previous 202 queue acknowledgement. If the outcome is UNKNOWN, check for the email before submitting another test.
 
 ### Example
 
@@ -233,7 +233,7 @@ import {
     SystemManagementApi,
     Configuration,
     AddNotificationTestRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -272,8 +272,12 @@ No authorization required
 ### HTTP response details
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
-|**202** | Test notification queued |  * Access-Control-Allow-Origin -  <br>  * Access-Control-Allow-Methods -  <br>  * Access-Control-Allow-Headers -  <br>  |
+|**200** | Email accepted by the configured provider |  * Access-Control-Allow-Origin -  <br>  * Access-Control-Allow-Methods -  <br>  * Access-Control-Allow-Headers -  <br>  |
 |**400** | Invalid request or notification configuration |  -  |
+|**401** | The caller is unauthorized for the site |  -  |
+|**422** | The configured provider could not submit the message |  -  |
+|**502** | Worker invocation or upstream service failure |  -  |
+|**504** | The request timed out before provider acceptance could be confirmed |  -  |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
@@ -288,7 +292,7 @@ Restores the specified snapshot into a separate OpenSearch index for the site.  
 import {
     SystemManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -342,7 +346,7 @@ Creates a manual snapshot of the specified site\'s OpenSearch index.  If the sit
 import {
     SystemManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -397,7 +401,7 @@ import {
     SystemManagementApi,
     Configuration,
     AddSiteRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -450,7 +454,7 @@ import {
     SystemManagementApi,
     Configuration,
     AddSystemInferenceModelAgreementRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -502,7 +506,7 @@ Cleans up stale data in the specified OpenSearch snapshot repository.  This endp
 import {
     SystemManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -559,7 +563,7 @@ Adds a new API Key
 import {
     SystemManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -613,7 +617,7 @@ Delete Locale
 import {
     SystemManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -667,7 +671,7 @@ Delete Local Resource Item
 import {
     SystemManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -724,7 +728,7 @@ Deletes the OpenSearch index
 import {
     SystemManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -775,7 +779,7 @@ Deletes the OpenSearch index by name
 import {
     SystemManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -826,7 +830,7 @@ Deletes the restored OpenSearch index created from the specified snapshot.  This
 import {
     SystemManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -880,7 +884,7 @@ Deletes a manual snapshot from the specified site\'s S3 snapshot repository.  Th
 import {
     SystemManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -934,7 +938,7 @@ Deletes the S3 snapshot repository configured for the specified site\'s OpenSear
 import {
     SystemManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -985,7 +989,7 @@ Deletes Site Group and permissions
 import {
     SystemManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -1040,7 +1044,7 @@ import {
     SystemManagementApi,
     Configuration,
     AddDelegationTokenRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -1095,7 +1099,7 @@ Returns all OpenSearch indices
 import {
     SystemManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -1139,7 +1143,7 @@ Returns the list of ApiKeys
 import {
     SystemManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -1196,7 +1200,7 @@ Returns the list of sites that the user has access to
 import {
     SystemManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -1247,7 +1251,7 @@ Returns the resource item
 import {
     SystemManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -1304,7 +1308,7 @@ Returns the list resource items
 import {
     SystemManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -1364,7 +1368,7 @@ Returns a list of locale(s) in a specified site
 import {
     SystemManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -1421,7 +1425,7 @@ Returns the numbering sequence configured for an attribute key
 import {
     SystemManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -1476,7 +1480,7 @@ Returns the numbering sequences configured for a site
 import {
     SystemManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -1533,7 +1537,7 @@ Returns the OpenSearch index settings   (Deprecated use /sites/{siteId}/opensear
 import {
     SystemManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -1584,7 +1588,7 @@ Returns the OpenSearch indices
 import {
     SystemManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -1635,7 +1639,7 @@ Returns details for a snapshot of the specified site\'s OpenSearch index.  For p
 import {
     SystemManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -1689,7 +1693,7 @@ Returns all configured OpenSearch S3 snapshot repositories for the deployment.  
 import {
     SystemManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -1733,7 +1737,7 @@ Returns the S3 snapshot repository configured for the specified site.  The repos
 import {
     SystemManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -1784,7 +1788,7 @@ Returns snapshots for the specified site\'s OpenSearch index.  For provisioned O
 import {
     SystemManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -1835,7 +1839,7 @@ Returns the supported API permission role types, grouped by permission group, wi
 import {
     SystemManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -1880,7 +1884,7 @@ Returns details of a group and permissions belonging to site
 import {
     SystemManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -1934,7 +1938,7 @@ Returns list of groups and permissions belonging to site
 import {
     SystemManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -1985,7 +1989,7 @@ Returns the list of sites that the user has access to
 import {
     SystemManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -2036,7 +2040,7 @@ Returns the system configuration
 import {
     SystemManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -2080,7 +2084,7 @@ Returns the system inference models
 import {
     SystemManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -2124,7 +2128,7 @@ Return the version of FormKiQ
 import {
     SystemManagementApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -2169,7 +2173,7 @@ import {
     SystemManagementApi,
     Configuration,
     SetLocaleResourceItemRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -2230,7 +2234,7 @@ import {
     SystemManagementApi,
     Configuration,
     SetNumberingSequenceRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -2289,7 +2293,7 @@ import {
     SystemManagementApi,
     Configuration,
     SetOpenSearchIndexRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -2344,7 +2348,7 @@ import {
     SystemManagementApi,
     Configuration,
     SetOpenSearchIndiceRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -2399,7 +2403,7 @@ import {
     SystemManagementApi,
     Configuration,
     SetGroupPermissionsRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -2457,7 +2461,7 @@ import {
     SystemManagementApi,
     Configuration,
     UpdateConfigurationRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -2513,7 +2517,7 @@ import {
     SystemManagementApi,
     Configuration,
     UpdateSiteRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);
@@ -2568,7 +2572,7 @@ import {
     SystemManagementApi,
     Configuration,
     UpdateSystemConfigurationRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SystemManagementApi(configuration);

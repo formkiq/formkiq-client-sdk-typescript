@@ -14,7 +14,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocumentSearchTag } from 'formkiq-client-sdk-typescript';
+import { DocumentSearchTag } from '@formkiq/client-sdk-typescript';
 
 const instance: DocumentSearchTag = {
     beginsWith,

@@ -15,7 +15,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddDocusignEnvelopesRequest } from 'formkiq-client-sdk-typescript';
+import { AddDocusignEnvelopesRequest } from '@formkiq/client-sdk-typescript';
 
 const instance: AddDocusignEnvelopesRequest = {
     emailSubject,

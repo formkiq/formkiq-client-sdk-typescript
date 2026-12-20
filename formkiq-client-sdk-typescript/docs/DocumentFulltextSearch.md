@@ -14,7 +14,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocumentFulltextSearch } from 'formkiq-client-sdk-typescript';
+import { DocumentFulltextSearch } from '@formkiq/client-sdk-typescript';
 
 const instance: DocumentFulltextSearch = {
     page,

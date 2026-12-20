@@ -8,7 +8,7 @@ Name | Type | Description | Notes
 **siteId** | **string** | Site Identifier | [optional] [default to undefined]
 **title** | **string** | Site Title | [optional] [default to undefined]
 **status** | [**SiteStatus**](SiteStatus.md) |  | [optional] [default to undefined]
-**permission** | [**SitePermission**](SitePermission.md) |  | [optional] [default to undefined]
+**permission** | [**SitePermission**](SitePermission.md) | Deprecated: use permissions | [optional] [default to undefined]
 **roles** | **Array&lt;string&gt;** | List of roles used to get permissions | [optional] [default to undefined]
 **permissions** | [**Array&lt;ApiPermissionGrant&gt;**](ApiPermissionGrant.md) |  | [optional] [default to undefined]
 **uploadEmail** | **string** | SiteId document upload email address | [optional] [default to undefined]
@@ -18,7 +18,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { Site } from 'formkiq-client-sdk-typescript';
+import { Site } from '@formkiq/client-sdk-typescript';
 
 const instance: Site = {
     siteId,

@@ -14,7 +14,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { WorkflowStepConditionSource } from 'formkiq-client-sdk-typescript';
+import { WorkflowStepConditionSource } from '@formkiq/client-sdk-typescript';
 
 const instance: WorkflowStepConditionSource = {
     attributeKey,

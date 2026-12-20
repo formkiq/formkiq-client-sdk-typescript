@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { UpdateSystemConfigurationRequest } from 'formkiq-client-sdk-typescript';
+import { UpdateSystemConfigurationRequest } from '@formkiq/client-sdk-typescript';
 
 const instance: UpdateSystemConfigurationRequest = {
     branding,

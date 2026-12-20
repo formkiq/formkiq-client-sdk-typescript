@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { OpenSearchS3Repository } from 'formkiq-client-sdk-typescript';
+import { OpenSearchS3Repository } from '@formkiq/client-sdk-typescript';
 
 const instance: OpenSearchS3Repository = {
     repository,

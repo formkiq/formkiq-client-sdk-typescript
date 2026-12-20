@@ -12,7 +12,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocumentSearchRequest } from 'formkiq-client-sdk-typescript';
+import { DocumentSearchRequest } from '@formkiq/client-sdk-typescript';
 
 const instance: DocumentSearchRequest = {
     query,

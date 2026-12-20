@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { MetadataExtractionAttribute } from 'formkiq-client-sdk-typescript';
+import { MetadataExtractionAttribute } from '@formkiq/client-sdk-typescript';
 
 const instance: MetadataExtractionAttribute = {
     key,

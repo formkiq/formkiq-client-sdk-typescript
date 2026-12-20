@@ -16,7 +16,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocumentTag } from 'formkiq-client-sdk-typescript';
+import { DocumentTag } from '@formkiq/client-sdk-typescript';
 
 const instance: DocumentTag = {
     insertedDate,

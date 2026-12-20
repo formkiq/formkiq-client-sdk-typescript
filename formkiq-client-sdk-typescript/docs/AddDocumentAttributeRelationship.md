@@ -13,7 +13,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddDocumentAttributeRelationship } from 'formkiq-client-sdk-typescript';
+import { AddDocumentAttributeRelationship } from '@formkiq/client-sdk-typescript';
 
 const instance: AddDocumentAttributeRelationship = {
     documentId,

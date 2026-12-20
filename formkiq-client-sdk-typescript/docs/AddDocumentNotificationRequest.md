@@ -15,7 +15,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddDocumentNotificationRequest } from 'formkiq-client-sdk-typescript';
+import { AddDocumentNotificationRequest } from '@formkiq/client-sdk-typescript';
 
 const instance: AddDocumentNotificationRequest = {
     notificationType,

@@ -12,7 +12,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocusignNotification } from 'formkiq-client-sdk-typescript';
+import { DocusignNotification } from '@formkiq/client-sdk-typescript';
 
 const instance: DocusignNotification = {
     useAccountDefaults,

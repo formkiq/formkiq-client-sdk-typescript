@@ -14,7 +14,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { Attribute } from 'formkiq-client-sdk-typescript';
+import { Attribute } from '@formkiq/client-sdk-typescript';
 
 const instance: Attribute = {
     type,

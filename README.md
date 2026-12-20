@@ -36,7 +36,7 @@ navigate to the folder of your consuming project and run one of the following co
 _published:_
 
 ```
-npm install formkiq-client-sdk-typescript@1.19.1 --save
+npm install @formkiq/client-sdk-typescript@1.19.3 --save
 ```
 
 _unPublished (not recommended):_
@@ -223,6 +223,9 @@ Class | Method | HTTP request | Description
 *SchemasApi* | [**setClassification**](docs/SchemasApi.md#setclassification) | **PUT** /sites/{siteId}/classifications/{classificationId} | Set Classification
 *SchemasApi* | [**setSitesSchema**](docs/SchemasApi.md#setsitesschema) | **PUT** /sites/{siteId}/schema/document | Set Sites Schema
 *ShortlinksApi* | [**addShortlink**](docs/ShortlinksApi.md#addshortlink) | **POST** /shortlinks | Add shortlink
+*ShortlinksApi* | [**deleteShortlink**](docs/ShortlinksApi.md#deleteshortlink) | **DELETE** /shortlinks/{slug} | Delete a short link
+*ShortlinksApi* | [**getShortlinks**](docs/ShortlinksApi.md#getshortlinks) | **GET** /shortlinks | Get shortlinks
+*ShortlinksApi* | [**updateShortlink**](docs/ShortlinksApi.md#updateshortlink) | **PATCH** /shortlinks/{slug} | Update a short link target
 *SystemManagementApi* | [**addApiKey**](docs/SystemManagementApi.md#addapikey) | **POST** /sites/{siteId}/apiKeys | Add API Key
 *SystemManagementApi* | [**addLocale**](docs/SystemManagementApi.md#addlocale) | **POST** /sites/{siteId}/locales | Add Locale
 *SystemManagementApi* | [**addLocaleResourceItem**](docs/SystemManagementApi.md#addlocaleresourceitem) | **POST** /sites/{siteId}/locales/{locale}/resourceItems | Add Locale Resource Item
@@ -361,6 +364,7 @@ Class | Method | HTTP request | Description
  - [AddDocumentWorkflowRequest](docs/AddDocumentWorkflowRequest.md)
  - [AddDocumentWorkflowResponse](docs/AddDocumentWorkflowResponse.md)
  - [AddDocusignEnvelopeRemindersRequest](docs/AddDocusignEnvelopeRemindersRequest.md)
+ - [AddDocusignEnvelopeRemindersRequestRecipientIdsInner](docs/AddDocusignEnvelopeRemindersRequestRecipientIdsInner.md)
  - [AddDocusignEnvelopeRemindersResponse](docs/AddDocusignEnvelopeRemindersResponse.md)
  - [AddDocusignEnvelopesRequest](docs/AddDocusignEnvelopesRequest.md)
  - [AddDocusignEnvelopesResponse](docs/AddDocusignEnvelopesResponse.md)
@@ -422,6 +426,7 @@ Class | Method | HTTP request | Description
  - [AddWorkflowStep](docs/AddWorkflowStep.md)
  - [AddWorkflowStepDecision](docs/AddWorkflowStepDecision.md)
  - [AddWorkflowStepQueue](docs/AddWorkflowStepQueue.md)
+ - [AdditionalDocusignConfig](docs/AdditionalDocusignConfig.md)
  - [ApiKey](docs/ApiKey.md)
  - [ApiPermission](docs/ApiPermission.md)
  - [ApiPermissionGrant](docs/ApiPermissionGrant.md)
@@ -508,6 +513,7 @@ Class | Method | HTTP request | Description
  - [DocumentSearchResponse](docs/DocumentSearchResponse.md)
  - [DocumentSearchTag](docs/DocumentSearchTag.md)
  - [DocumentSearchTags](docs/DocumentSearchTags.md)
+ - [DocumentShortlink](docs/DocumentShortlink.md)
  - [DocumentSync](docs/DocumentSync.md)
  - [DocumentSyncService](docs/DocumentSyncService.md)
  - [DocumentSyncStatus](docs/DocumentSyncStatus.md)
@@ -617,6 +623,7 @@ Class | Method | HTTP request | Description
  - [GetRulesResponse](docs/GetRulesResponse.md)
  - [GetRulesetResponse](docs/GetRulesetResponse.md)
  - [GetRulesetsResponse](docs/GetRulesetsResponse.md)
+ - [GetShortlinksResponse](docs/GetShortlinksResponse.md)
  - [GetSiteGroupResponse](docs/GetSiteGroupResponse.md)
  - [GetSiteGroupsResponse](docs/GetSiteGroupsResponse.md)
  - [GetSitesResponse](docs/GetSitesResponse.md)
@@ -683,6 +690,7 @@ Class | Method | HTTP request | Description
  - [NotificationEmailProvider](docs/NotificationEmailProvider.md)
  - [NotificationEmailSmtpConfig](docs/NotificationEmailSmtpConfig.md)
  - [NotificationEmailSmtpConnectionSecurity](docs/NotificationEmailSmtpConnectionSecurity.md)
+ - [NotificationTestErrorResponse](docs/NotificationTestErrorResponse.md)
  - [NumberingSequence](docs/NumberingSequence.md)
  - [NumberingSequenceReset](docs/NumberingSequenceReset.md)
  - [OcrConfig](docs/OcrConfig.md)
@@ -772,6 +780,8 @@ Class | Method | HTTP request | Description
  - [SetSchemaAttributes](docs/SetSchemaAttributes.md)
  - [SetSitesSchemaRequest](docs/SetSitesSchemaRequest.md)
  - [SetWorkflowRequest](docs/SetWorkflowRequest.md)
+ - [Shortlink](docs/Shortlink.md)
+ - [ShortlinkDocumentTarget](docs/ShortlinkDocumentTarget.md)
  - [Site](docs/Site.md)
  - [SiteConfig](docs/SiteConfig.md)
  - [SiteGroup](docs/SiteGroup.md)
@@ -805,6 +815,7 @@ Class | Method | HTTP request | Description
  - [UpdateRuleset](docs/UpdateRuleset.md)
  - [UpdateRulesetRequest](docs/UpdateRulesetRequest.md)
  - [UpdateRulesetResponse](docs/UpdateRulesetResponse.md)
+ - [UpdateShortlinkRequest](docs/UpdateShortlinkRequest.md)
  - [UpdateSite](docs/UpdateSite.md)
  - [UpdateSiteRequest](docs/UpdateSiteRequest.md)
  - [UpdateSystemConfigurationRequest](docs/UpdateSystemConfigurationRequest.md)

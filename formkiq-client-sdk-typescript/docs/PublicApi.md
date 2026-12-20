@@ -19,7 +19,7 @@ import {
     PublicApi,
     Configuration,
     AddDocumentRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new PublicApi(configuration);
@@ -73,7 +73,7 @@ Receive an incoming public post to a specified webhook and creates a document ba
 import {
     PublicApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new PublicApi(configuration);

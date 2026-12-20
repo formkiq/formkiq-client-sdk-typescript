@@ -14,7 +14,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { UserActivity } from 'formkiq-client-sdk-typescript';
+import { UserActivity } from '@formkiq/client-sdk-typescript';
 
 const instance: UserActivity = {
     type,

@@ -18,7 +18,7 @@ import {
     ReindexApi,
     Configuration,
     AddReindexDocumentRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new ReindexApi(configuration);

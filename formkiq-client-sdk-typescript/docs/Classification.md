@@ -13,7 +13,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { Classification } from 'formkiq-client-sdk-typescript';
+import { Classification } from '@formkiq/client-sdk-typescript';
 
 const instance: Classification = {
     name,

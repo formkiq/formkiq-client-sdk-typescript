@@ -13,7 +13,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocumentSearchTags } from 'formkiq-client-sdk-typescript';
+import { DocumentSearchTags } from '@formkiq/client-sdk-typescript';
 
 const instance: DocumentSearchTags = {
     eq,

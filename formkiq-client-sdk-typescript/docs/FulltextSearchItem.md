@@ -26,7 +26,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { FulltextSearchItem } from 'formkiq-client-sdk-typescript';
+import { FulltextSearchItem } from '@formkiq/client-sdk-typescript';
 
 const instance: FulltextSearchItem = {
     siteId,

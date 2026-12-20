@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { ValidationError } from 'formkiq-client-sdk-typescript';
+import { ValidationError } from '@formkiq/client-sdk-typescript';
 
 const instance: ValidationError = {
     key,

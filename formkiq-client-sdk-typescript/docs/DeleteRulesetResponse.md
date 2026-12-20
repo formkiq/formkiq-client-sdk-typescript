@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DeleteRulesetResponse } from 'formkiq-client-sdk-typescript';
+import { DeleteRulesetResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: DeleteRulesetResponse = {
     message,

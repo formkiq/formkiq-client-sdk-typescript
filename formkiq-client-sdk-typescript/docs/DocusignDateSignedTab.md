@@ -27,7 +27,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocusignDateSignedTab } from 'formkiq-client-sdk-typescript';
+import { DocusignDateSignedTab } from '@formkiq/client-sdk-typescript';
 
 const instance: DocusignDateSignedTab = {
     anchorString,

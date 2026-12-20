@@ -9,7 +9,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddDocumentAttribute } from 'formkiq-client-sdk-typescript';
+import { AddDocumentAttribute } from '@formkiq/client-sdk-typescript';
 
 const instance: AddDocumentAttribute = {
 };

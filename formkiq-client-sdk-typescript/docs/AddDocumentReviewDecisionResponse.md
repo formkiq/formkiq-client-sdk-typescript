@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddDocumentReviewDecisionResponse } from 'formkiq-client-sdk-typescript';
+import { AddDocumentReviewDecisionResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: AddDocumentReviewDecisionResponse = {
     decisionId,

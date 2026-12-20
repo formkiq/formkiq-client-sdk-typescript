@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { SetDocumentRestoreResponse } from 'formkiq-client-sdk-typescript';
+import { SetDocumentRestoreResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: SetDocumentRestoreResponse = {
     message,

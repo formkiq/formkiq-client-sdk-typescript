@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddDocumentTagsRequest } from 'formkiq-client-sdk-typescript';
+import { AddDocumentTagsRequest } from '@formkiq/client-sdk-typescript';
 
 const instance: AddDocumentTagsRequest = {
     tags,

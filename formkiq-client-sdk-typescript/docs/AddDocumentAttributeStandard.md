@@ -18,7 +18,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddDocumentAttributeStandard } from 'formkiq-client-sdk-typescript';
+import { AddDocumentAttributeStandard } from '@formkiq/client-sdk-typescript';
 
 const instance: AddDocumentAttributeStandard = {
     key,

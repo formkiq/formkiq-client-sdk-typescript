@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { SetDocumentVersionResponse } from 'formkiq-client-sdk-typescript';
+import { SetDocumentVersionResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: SetDocumentVersionResponse = {
     message,

@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddDocumentSync } from 'formkiq-client-sdk-typescript';
+import { AddDocumentSync } from '@formkiq/client-sdk-typescript';
 
 const instance: AddDocumentSync = {
     service,

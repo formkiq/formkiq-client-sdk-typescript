@@ -25,7 +25,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocusignEnvelopeRecipient } from 'formkiq-client-sdk-typescript';
+import { DocusignEnvelopeRecipient } from '@formkiq/client-sdk-typescript';
 
 const instance: DocusignEnvelopeRecipient = {
     recipientId,

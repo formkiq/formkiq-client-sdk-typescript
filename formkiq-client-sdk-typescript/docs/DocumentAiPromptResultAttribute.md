@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocumentAiPromptResultAttribute } from 'formkiq-client-sdk-typescript';
+import { DocumentAiPromptResultAttribute } from '@formkiq/client-sdk-typescript';
 
 const instance: DocumentAiPromptResultAttribute = {
     key,

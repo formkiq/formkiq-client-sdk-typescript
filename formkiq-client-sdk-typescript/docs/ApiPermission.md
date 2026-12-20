@@ -104,7 +104,11 @@ Scoped API permission identifier. READ_ENTITY, WRITE_ENTITY and DELETE_ENTITY ap
 
 * `DeleteSchemas` (value: `'DELETE_SCHEMAS'`)
 
+* `ReadShortlinks` (value: `'READ_SHORTLINKS'`)
+
 * `WriteShortlinks` (value: `'WRITE_SHORTLINKS'`)
+
+* `DeleteShortlinks` (value: `'DELETE_SHORTLINKS'`)
 
 * `ReadSystemManagement` (value: `'READ_SYSTEM_MANAGEMENT'`)
 

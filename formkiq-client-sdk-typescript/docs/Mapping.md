@@ -14,7 +14,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { Mapping } from 'formkiq-client-sdk-typescript';
+import { Mapping } from '@formkiq/client-sdk-typescript';
 
 const instance: Mapping = {
     mappingId,

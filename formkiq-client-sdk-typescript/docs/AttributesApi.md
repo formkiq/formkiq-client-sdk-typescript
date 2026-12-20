@@ -23,7 +23,7 @@ import {
     AttributesApi,
     Configuration,
     AddAttributeRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new AttributesApi(configuration);
@@ -78,7 +78,7 @@ Delete a attribute
 import {
     AttributesApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new AttributesApi(configuration);
@@ -133,7 +133,7 @@ Returns a attribute
 import {
     AttributesApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new AttributesApi(configuration);
@@ -187,7 +187,7 @@ Returns an attribute\'s allowed values that spans across all classifications and
 import {
     AttributesApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new AttributesApi(configuration);
@@ -241,7 +241,7 @@ Returns a list of attributes
 import {
     AttributesApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new AttributesApi(configuration);
@@ -299,7 +299,7 @@ import {
     AttributesApi,
     Configuration,
     UpdateAttributeRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new AttributesApi(configuration);

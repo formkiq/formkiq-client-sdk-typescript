@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { GetDocumentAiPromptResultsResponse } from 'formkiq-client-sdk-typescript';
+import { GetDocumentAiPromptResultsResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: GetDocumentAiPromptResultsResponse = {
     next,

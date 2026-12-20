@@ -13,7 +13,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddDocumentAttributeEntityValue } from 'formkiq-client-sdk-typescript';
+import { AddDocumentAttributeEntityValue } from '@formkiq/client-sdk-typescript';
 
 const instance: AddDocumentAttributeEntityValue = {
     entityTypeId,

@@ -17,7 +17,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocumentVersion } from 'formkiq-client-sdk-typescript';
+import { DocumentVersion } from '@formkiq/client-sdk-typescript';
 
 const instance: DocumentVersion = {
     insertedDate,

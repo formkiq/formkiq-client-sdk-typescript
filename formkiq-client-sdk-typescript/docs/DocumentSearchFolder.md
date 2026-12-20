@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocumentSearchFolder } from 'formkiq-client-sdk-typescript';
+import { DocumentSearchFolder } from '@formkiq/client-sdk-typescript';
 
 const instance: DocumentSearchFolder = {
     beginsWith,

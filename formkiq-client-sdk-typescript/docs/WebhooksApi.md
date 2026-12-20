@@ -25,7 +25,7 @@ import {
     WebhooksApi,
     Configuration,
     AddWebhookRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new WebhooksApi(configuration);
@@ -79,7 +79,7 @@ Receive an incoming private webhook and creates a document based on the webhook\
 import {
     WebhooksApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new WebhooksApi(configuration);
@@ -137,7 +137,7 @@ import {
     WebhooksApi,
     Configuration,
     AddWebhookTagRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new WebhooksApi(configuration);
@@ -194,7 +194,7 @@ Delete a webhook; this will disable sending, receiving, or processing of data fr
 import {
     WebhooksApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new WebhooksApi(configuration);
@@ -248,7 +248,7 @@ Return a webhook\'s details, i.e., its metadata
 import {
     WebhooksApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new WebhooksApi(configuration);
@@ -302,7 +302,7 @@ Get a webhook\'s tags
 import {
     WebhooksApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new WebhooksApi(configuration);
@@ -356,7 +356,7 @@ Return a list of webhooks; each webhook\'s id can be provided to an external ser
 import {
     WebhooksApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new WebhooksApi(configuration);
@@ -414,7 +414,7 @@ import {
     WebhooksApi,
     Configuration,
     AddWebhookRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new WebhooksApi(configuration);

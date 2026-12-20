@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddFolderShareResponse } from 'formkiq-client-sdk-typescript';
+import { AddFolderShareResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: AddFolderShareResponse = {
     message,

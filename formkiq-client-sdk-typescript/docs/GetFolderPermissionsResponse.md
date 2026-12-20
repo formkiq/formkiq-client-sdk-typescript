@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { GetFolderPermissionsResponse } from 'formkiq-client-sdk-typescript';
+import { GetFolderPermissionsResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: GetFolderPermissionsResponse = {
     roles,

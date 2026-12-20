@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { UpdateSite } from 'formkiq-client-sdk-typescript';
+import { UpdateSite } from '@formkiq/client-sdk-typescript';
 
 const instance: UpdateSite = {
     title,

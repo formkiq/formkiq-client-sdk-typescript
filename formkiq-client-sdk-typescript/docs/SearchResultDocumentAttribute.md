@@ -15,7 +15,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { SearchResultDocumentAttribute } from 'formkiq-client-sdk-typescript';
+import { SearchResultDocumentAttribute } from '@formkiq/client-sdk-typescript';
 
 const instance: SearchResultDocumentAttribute = {
     jsonValue,

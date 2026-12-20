@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { GetGroupResponse } from 'formkiq-client-sdk-typescript';
+import { GetGroupResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: GetGroupResponse = {
     group,

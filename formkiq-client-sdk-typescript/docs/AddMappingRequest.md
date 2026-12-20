@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddMappingRequest } from 'formkiq-client-sdk-typescript';
+import { AddMappingRequest } from '@formkiq/client-sdk-typescript';
 
 const instance: AddMappingRequest = {
     mapping,

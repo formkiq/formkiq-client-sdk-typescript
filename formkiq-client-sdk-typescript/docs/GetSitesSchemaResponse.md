@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { GetSitesSchemaResponse } from 'formkiq-client-sdk-typescript';
+import { GetSitesSchemaResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: GetSitesSchemaResponse = {
     name,

@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { PermissionCatalogRoleType } from 'formkiq-client-sdk-typescript';
+import { PermissionCatalogRoleType } from '@formkiq/client-sdk-typescript';
 
 const instance: PermissionCatalogRoleType = {
     name,

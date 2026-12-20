@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { GetEntityResponse } from 'formkiq-client-sdk-typescript';
+import { GetEntityResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: GetEntityResponse = {
     entity,

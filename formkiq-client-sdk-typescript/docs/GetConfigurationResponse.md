@@ -16,11 +16,12 @@ Name | Type | Description | Notes
 **ocr** | [**OcrConfig**](OcrConfig.md) |  | [optional] [default to undefined]
 **google** | [**GoogleConfig**](GoogleConfig.md) |  | [optional] [default to undefined]
 **docusign** | [**DocusignConfig**](DocusignConfig.md) |  | [optional] [default to undefined]
+**additionalDocusignAccounts** | [**Array&lt;AdditionalDocusignConfig&gt;**](AdditionalDocusignConfig.md) | Additional DocuSign account configurations selectable through accountId. The docusign configuration remains the default for new envelopes when accountId is omitted. Each entry has its own environment, credentials, and callback settings, with no implicit inheritance from docusign. | [optional] [default to undefined]
 
 ## Example
 
 ```typescript
-import { GetConfigurationResponse } from 'formkiq-client-sdk-typescript';
+import { GetConfigurationResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: GetConfigurationResponse = {
     branding,
@@ -34,6 +35,7 @@ const instance: GetConfigurationResponse = {
     ocr,
     google,
     docusign,
+    additionalDocusignAccounts,
 };
 ```
 

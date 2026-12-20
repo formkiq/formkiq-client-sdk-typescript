@@ -12,7 +12,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocusignNotificationExpirations } from 'formkiq-client-sdk-typescript';
+import { DocusignNotificationExpirations } from '@formkiq/client-sdk-typescript';
 
 const instance: DocusignNotificationExpirations = {
     expireAfter,

@@ -12,7 +12,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddSite } from 'formkiq-client-sdk-typescript';
+import { AddSite } from '@formkiq/client-sdk-typescript';
 
 const instance: AddSite = {
     id,

@@ -16,7 +16,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AttributeSchemaOptional } from 'formkiq-client-sdk-typescript';
+import { AttributeSchemaOptional } from '@formkiq/client-sdk-typescript';
 
 const instance: AttributeSchemaOptional = {
     defaultEntityTypeId,

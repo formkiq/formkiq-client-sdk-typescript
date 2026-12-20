@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { GetMappingsResponse } from 'formkiq-client-sdk-typescript';
+import { GetMappingsResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: GetMappingsResponse = {
     mappings,

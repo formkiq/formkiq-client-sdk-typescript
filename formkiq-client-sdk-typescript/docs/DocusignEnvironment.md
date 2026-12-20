@@ -1,6 +1,6 @@
 # DocusignEnvironment
 
-Docusign environment. When omitted from an E-Signature request, defaults to docusignEnvironment in the site configuration.
+DocuSign environment. An explicit request value retains existing behavior. When omitted, defaults to the selected configuration\'s environment: the matching configuration when accountId is explicitly supplied, otherwise the site\'s default docusign configuration.
 
 ## Enum
 

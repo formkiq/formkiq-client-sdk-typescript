@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DeleteDocument404Response } from 'formkiq-client-sdk-typescript';
+import { DeleteDocument404Response } from '@formkiq/client-sdk-typescript';
 
 const instance: DeleteDocument404Response = {
     message,

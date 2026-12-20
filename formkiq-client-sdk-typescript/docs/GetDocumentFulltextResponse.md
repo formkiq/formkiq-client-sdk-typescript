@@ -27,7 +27,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { GetDocumentFulltextResponse } from 'formkiq-client-sdk-typescript';
+import { GetDocumentFulltextResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: GetDocumentFulltextResponse = {
     siteId,

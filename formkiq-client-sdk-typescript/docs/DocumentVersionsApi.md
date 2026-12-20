@@ -19,7 +19,7 @@ Delete a specific previous document version; available as an Add-On Module
 import {
     DocumentVersionsApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentVersionsApi(configuration);
@@ -82,7 +82,7 @@ Get a listing of document content and metadata versions; available as an Add-On 
 import {
     DocumentVersionsApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentVersionsApi(configuration);
@@ -149,7 +149,7 @@ import {
     DocumentVersionsApi,
     Configuration,
     SetDocumentVersionRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentVersionsApi(configuration);

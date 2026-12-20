@@ -13,7 +13,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { WatermarkPosition } from 'formkiq-client-sdk-typescript';
+import { WatermarkPosition } from '@formkiq/client-sdk-typescript';
 
 const instance: WatermarkPosition = {
     xAnchor,

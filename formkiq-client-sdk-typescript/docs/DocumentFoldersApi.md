@@ -23,7 +23,7 @@ import {
     DocumentFoldersApi,
     Configuration,
     AddFolderRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentFoldersApi(configuration);
@@ -80,7 +80,7 @@ Delete a specific folder; folder must be empty
 import {
     DocumentFoldersApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentFoldersApi(configuration);
@@ -137,7 +137,7 @@ Get list of documents in a folder
 import {
     DocumentFoldersApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentFoldersApi(configuration);
@@ -203,7 +203,7 @@ Get list of permissions for a folder
 import {
     DocumentFoldersApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentFoldersApi(configuration);
@@ -258,7 +258,7 @@ import {
     DocumentFoldersApi,
     Configuration,
     MoveFolderRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentFoldersApi(configuration);
@@ -316,7 +316,7 @@ import {
     DocumentFoldersApi,
     Configuration,
     SetFolderPermissionsRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentFoldersApi(configuration);

@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { QueryFulltextResponse } from 'formkiq-client-sdk-typescript';
+import { QueryFulltextResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: QueryFulltextResponse = {
     result,

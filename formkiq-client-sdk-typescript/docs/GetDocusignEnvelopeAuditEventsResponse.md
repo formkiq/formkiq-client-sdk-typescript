@@ -12,7 +12,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { GetDocusignEnvelopeAuditEventsResponse } from 'formkiq-client-sdk-typescript';
+import { GetDocusignEnvelopeAuditEventsResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: GetDocusignEnvelopeAuditEventsResponse = {
     auditEvents,

@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { SearchResponseFields } from 'formkiq-client-sdk-typescript';
+import { SearchResponseFields } from '@formkiq/client-sdk-typescript';
 
 const instance: SearchResponseFields = {
     attributes,

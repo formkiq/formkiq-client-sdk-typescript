@@ -18,7 +18,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocusignEnvelopePaymentEvent } from 'formkiq-client-sdk-typescript';
+import { DocusignEnvelopePaymentEvent } from '@formkiq/client-sdk-typescript';
 
 const instance: DocusignEnvelopePaymentEvent = {
     accountId,

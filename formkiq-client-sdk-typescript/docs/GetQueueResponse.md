@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { GetQueueResponse } from 'formkiq-client-sdk-typescript';
+import { GetQueueResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: GetQueueResponse = {
     name,

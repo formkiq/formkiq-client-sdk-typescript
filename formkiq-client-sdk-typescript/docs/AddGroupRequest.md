@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddGroupRequest } from 'formkiq-client-sdk-typescript';
+import { AddGroupRequest } from '@formkiq/client-sdk-typescript';
 
 const instance: AddGroupRequest = {
     group,

@@ -31,7 +31,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { GetDocumentResponse } from 'formkiq-client-sdk-typescript';
+import { GetDocumentResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: GetDocumentResponse = {
     artifactId,

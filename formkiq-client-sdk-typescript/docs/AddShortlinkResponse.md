@@ -6,14 +6,16 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **url** | **string** | Shortlink URL | [optional] [default to undefined]
+**shortlink** | [**DocumentShortlink**](DocumentShortlink.md) |  | [optional] [default to undefined]
 
 ## Example
 
 ```typescript
-import { AddShortlinkResponse } from 'formkiq-client-sdk-typescript';
+import { AddShortlinkResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: AddShortlinkResponse = {
     url,
+    shortlink,
 };
 ```
 

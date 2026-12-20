@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { SetDocumentTagKeyRequest } from 'formkiq-client-sdk-typescript';
+import { SetDocumentTagKeyRequest } from '@formkiq/client-sdk-typescript';
 
 const instance: SetDocumentTagKeyRequest = {
     value,

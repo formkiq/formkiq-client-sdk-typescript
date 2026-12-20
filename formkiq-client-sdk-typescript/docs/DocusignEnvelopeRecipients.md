@@ -22,7 +22,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocusignEnvelopeRecipients } from 'formkiq-client-sdk-typescript';
+import { DocusignEnvelopeRecipients } from '@formkiq/client-sdk-typescript';
 
 const instance: DocusignEnvelopeRecipients = {
     recipientCount,

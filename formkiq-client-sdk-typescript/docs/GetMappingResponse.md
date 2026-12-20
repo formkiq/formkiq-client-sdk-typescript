@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { GetMappingResponse } from 'formkiq-client-sdk-typescript';
+import { GetMappingResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: GetMappingResponse = {
     mapping,

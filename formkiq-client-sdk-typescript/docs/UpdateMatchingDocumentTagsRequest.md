@@ -12,7 +12,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { UpdateMatchingDocumentTagsRequest } from 'formkiq-client-sdk-typescript';
+import { UpdateMatchingDocumentTagsRequest } from '@formkiq/client-sdk-typescript';
 
 const instance: UpdateMatchingDocumentTagsRequest = {
     match,

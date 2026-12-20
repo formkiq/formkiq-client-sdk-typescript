@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddDocusignEnvelopesResponse } from 'formkiq-client-sdk-typescript';
+import { AddDocusignEnvelopesResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: AddDocusignEnvelopesResponse = {
     envelopeId,

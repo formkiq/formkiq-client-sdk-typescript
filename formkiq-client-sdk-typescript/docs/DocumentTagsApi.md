@@ -26,7 +26,7 @@ import {
     DocumentTagsApi,
     Configuration,
     AddDocumentTagsRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentTagsApi(configuration);
@@ -86,7 +86,7 @@ Delete a document tag by using its key
 import {
     DocumentTagsApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentTagsApi(configuration);
@@ -146,7 +146,7 @@ Delete a specific document tag\'s key/value combination; the request will be ign
 import {
     DocumentTagsApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentTagsApi(configuration);
@@ -212,7 +212,7 @@ Get a document tag by using its key
 import {
     DocumentTagsApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentTagsApi(configuration);
@@ -275,7 +275,7 @@ Get a listing of a document\'s tags
 import {
     DocumentTagsApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentTagsApi(configuration);
@@ -345,7 +345,7 @@ import {
     DocumentTagsApi,
     Configuration,
     SetDocumentTagKeyRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentTagsApi(configuration);
@@ -409,7 +409,7 @@ import {
     DocumentTagsApi,
     Configuration,
     AddDocumentTagsRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentTagsApi(configuration);
@@ -470,7 +470,7 @@ import {
     DocumentTagsApi,
     Configuration,
     AddDocumentTagsRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentTagsApi(configuration);
@@ -531,7 +531,7 @@ import {
     DocumentTagsApi,
     Configuration,
     UpdateMatchingDocumentTagsRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentTagsApi(configuration);

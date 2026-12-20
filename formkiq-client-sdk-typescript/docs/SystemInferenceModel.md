@@ -17,7 +17,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { SystemInferenceModel } from 'formkiq-client-sdk-typescript';
+import { SystemInferenceModel } from '@formkiq/client-sdk-typescript';
 
 const instance: SystemInferenceModel = {
     name,

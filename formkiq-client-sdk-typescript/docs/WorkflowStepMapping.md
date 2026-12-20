@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { WorkflowStepMapping } from 'formkiq-client-sdk-typescript';
+import { WorkflowStepMapping } from '@formkiq/client-sdk-typescript';
 
 const instance: WorkflowStepMapping = {
     mappingId,

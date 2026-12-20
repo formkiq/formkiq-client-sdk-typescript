@@ -14,7 +14,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { UpdateRule } from 'formkiq-client-sdk-typescript';
+import { UpdateRule } from '@formkiq/client-sdk-typescript';
 
 const instance: UpdateRule = {
     priority,

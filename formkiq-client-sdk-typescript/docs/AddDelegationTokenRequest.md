@@ -12,7 +12,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddDelegationTokenRequest } from 'formkiq-client-sdk-typescript';
+import { AddDelegationTokenRequest } from '@formkiq/client-sdk-typescript';
 
 const instance: AddDelegationTokenRequest = {
     permissions,

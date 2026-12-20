@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { GetUserGroupsResponse } from 'formkiq-client-sdk-typescript';
+import { GetUserGroupsResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: GetUserGroupsResponse = {
     next,

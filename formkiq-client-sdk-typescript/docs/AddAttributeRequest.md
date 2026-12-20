@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddAttributeRequest } from 'formkiq-client-sdk-typescript';
+import { AddAttributeRequest } from '@formkiq/client-sdk-typescript';
 
 const instance: AddAttributeRequest = {
     attribute,

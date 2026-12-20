@@ -25,7 +25,7 @@ import {
     IntelligentDocumentProcessingApi,
     Configuration,
     AddDocumentAiPromptRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new IntelligentDocumentProcessingApi(configuration);
@@ -88,7 +88,7 @@ Create a document Metadatq Extraction Result attributes within a document; avail
 import {
     IntelligentDocumentProcessingApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new IntelligentDocumentProcessingApi(configuration);
@@ -148,7 +148,7 @@ Retrieve all document\'s metadata extraction; available as an Add-On Module. **D
 import {
     IntelligentDocumentProcessingApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new IntelligentDocumentProcessingApi(configuration);
@@ -211,7 +211,7 @@ Retrieve document AI results from an LLM prompt; available as an Add-On Module
 import {
     IntelligentDocumentProcessingApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new IntelligentDocumentProcessingApi(configuration);
@@ -280,7 +280,7 @@ Retrieve document AI results from LLM prompts; available as an Add-On Module
 import {
     IntelligentDocumentProcessingApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new IntelligentDocumentProcessingApi(configuration);
@@ -346,7 +346,7 @@ Retrieve an document\'s data classification; available as an Add-On Module. **De
 import {
     IntelligentDocumentProcessingApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new IntelligentDocumentProcessingApi(configuration);
@@ -409,7 +409,7 @@ Retrieve an document\'s metadata extraction; available as an Add-On Module. **De
 import {
     IntelligentDocumentProcessingApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new IntelligentDocumentProcessingApi(configuration);
@@ -476,7 +476,7 @@ import {
     IntelligentDocumentProcessingApi,
     Configuration,
     SetDocumentDataClassificationRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new IntelligentDocumentProcessingApi(configuration);

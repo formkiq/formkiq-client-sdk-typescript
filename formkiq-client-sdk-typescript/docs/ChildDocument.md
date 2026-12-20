@@ -25,7 +25,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { ChildDocument } from 'formkiq-client-sdk-typescript';
+import { ChildDocument } from '@formkiq/client-sdk-typescript';
 
 const instance: ChildDocument = {
     path,

@@ -14,7 +14,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddLocaleResourceClassificationItem } from 'formkiq-client-sdk-typescript';
+import { AddLocaleResourceClassificationItem } from '@formkiq/client-sdk-typescript';
 
 const instance: AddLocaleResourceClassificationItem = {
     itemType,

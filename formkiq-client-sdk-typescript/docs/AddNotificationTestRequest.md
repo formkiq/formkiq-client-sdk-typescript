@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddNotificationTestRequest } from 'formkiq-client-sdk-typescript';
+import { AddNotificationTestRequest } from '@formkiq/client-sdk-typescript';
 
 const instance: AddNotificationTestRequest = {
     to,

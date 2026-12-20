@@ -12,7 +12,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { GenerateDocumentAttributeValueResponse } from 'formkiq-client-sdk-typescript';
+import { GenerateDocumentAttributeValueResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: GenerateDocumentAttributeValueResponse = {
     attribute,

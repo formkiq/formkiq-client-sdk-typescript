@@ -20,7 +20,7 @@ import {
     DocumentActionsApi,
     Configuration,
     AddDocumentActionsRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentActionsApi(configuration);
@@ -81,7 +81,7 @@ Retries all failed document action(s). Failed action status changes to \"FAILED_
 import {
     DocumentActionsApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentActionsApi(configuration);
@@ -139,7 +139,7 @@ Get document actions and their status
 import {
     DocumentActionsApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentActionsApi(configuration);

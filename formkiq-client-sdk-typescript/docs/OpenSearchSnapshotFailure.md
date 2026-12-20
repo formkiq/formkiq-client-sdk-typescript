@@ -16,7 +16,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { OpenSearchSnapshotFailure } from 'formkiq-client-sdk-typescript';
+import { OpenSearchSnapshotFailure } from '@formkiq/client-sdk-typescript';
 
 const instance: OpenSearchSnapshotFailure = {
     index,

@@ -26,7 +26,7 @@ import {
     SchemasApi,
     Configuration,
     AddClassificationRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SchemasApi(configuration);
@@ -81,7 +81,7 @@ Delete Classification
 import {
     SchemasApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SchemasApi(configuration);
@@ -135,7 +135,7 @@ Get Classification
 import {
     SchemasApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SchemasApi(configuration);
@@ -192,7 +192,7 @@ Returns an attribute\'s allowed values that spans for a specific classifications
 import {
     SchemasApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SchemasApi(configuration);
@@ -252,7 +252,7 @@ Gets Sites Classifications
 import {
     SchemasApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SchemasApi(configuration);
@@ -309,7 +309,7 @@ Gets Sites schema
 import {
     SchemasApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SchemasApi(configuration);
@@ -363,7 +363,7 @@ Returns an attribute\'s allowed values from the site schema
 import {
     SchemasApi,
     Configuration
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SchemasApi(configuration);
@@ -421,7 +421,7 @@ import {
     SchemasApi,
     Configuration,
     SetClassificationRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SchemasApi(configuration);
@@ -480,7 +480,7 @@ import {
     SchemasApi,
     Configuration,
     SetSitesSchemaRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new SchemasApi(configuration);

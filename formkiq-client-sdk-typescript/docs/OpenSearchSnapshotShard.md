@@ -12,7 +12,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { OpenSearchSnapshotShard } from 'formkiq-client-sdk-typescript';
+import { OpenSearchSnapshotShard } from '@formkiq/client-sdk-typescript';
 
 const instance: OpenSearchSnapshotShard = {
     total,

@@ -18,7 +18,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AttributeSchemaRequired } from 'formkiq-client-sdk-typescript';
+import { AttributeSchemaRequired } from '@formkiq/client-sdk-typescript';
 
 const instance: AttributeSchemaRequired = {
     attributeKey,

@@ -18,7 +18,7 @@ import {
     DocumentSearchApi,
     Configuration,
     DocumentSearchRequest
-} from 'formkiq-client-sdk-typescript';
+} from '@formkiq/client-sdk-typescript';
 
 const configuration = new Configuration();
 const apiInstance = new DocumentSearchApi(configuration);
@@ -29,6 +29,7 @@ let limit: string; //Limit Results (optional) (default to '10')
 let next: string; //Next page of results token (optional) (default to undefined)
 let previous: string; //Previous page of results token (optional) (default to undefined)
 let projection: 'DOCUMENTS' | 'COUNT'; //Controls the search response projection. `DOCUMENTS` returns matching documents and pagination tokens. `COUNT` returns `count` and `truncated`, and omits `documents`, `next`, and `previous`. (optional) (default to 'DOCUMENTS')
+let includeChildDocuments: boolean; //Set to `true` to include each result\'s direct child documents from the selected site in its nested `documents` array. Applies to the `DOCUMENTS` projection. Pagination applies to the top-level search results. (optional) (default to false)
 
 const { status, data } = await apiInstance.documentSearch(
     documentSearchRequest,
@@ -36,7 +37,8 @@ const { status, data } = await apiInstance.documentSearch(
     limit,
     next,
     previous,
-    projection
+    projection,
+    includeChildDocuments
 );
 ```
 
@@ -50,6 +52,7 @@ const { status, data } = await apiInstance.documentSearch(
 | **next** | [**string**] | Next page of results token | (optional) defaults to undefined|
 | **previous** | [**string**] | Previous page of results token | (optional) defaults to undefined|
 | **projection** | [**&#39;DOCUMENTS&#39; | &#39;COUNT&#39;**]**Array<&#39;DOCUMENTS&#39; &#124; &#39;COUNT&#39;>** | Controls the search response projection. &#x60;DOCUMENTS&#x60; returns matching documents and pagination tokens. &#x60;COUNT&#x60; returns &#x60;count&#x60; and &#x60;truncated&#x60;, and omits &#x60;documents&#x60;, &#x60;next&#x60;, and &#x60;previous&#x60;. | (optional) defaults to 'DOCUMENTS'|
+| **includeChildDocuments** | [**boolean**] | Set to &#x60;true&#x60; to include each result\&#39;s direct child documents from the selected site in its nested &#x60;documents&#x60; array. Applies to the &#x60;DOCUMENTS&#x60; projection. Pagination applies to the top-level search results. | (optional) defaults to false|
 
 
 ### Return type

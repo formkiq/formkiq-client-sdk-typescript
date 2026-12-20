@@ -13,7 +13,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { UserNotification } from 'formkiq-client-sdk-typescript';
+import { UserNotification } from '@formkiq/client-sdk-typescript';
 
 const instance: UserNotification = {
     documentId,

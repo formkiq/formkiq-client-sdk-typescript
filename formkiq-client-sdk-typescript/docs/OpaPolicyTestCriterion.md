@@ -12,7 +12,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { OpaPolicyTestCriterion } from 'formkiq-client-sdk-typescript';
+import { OpaPolicyTestCriterion } from '@formkiq/client-sdk-typescript';
 
 const instance: OpaPolicyTestCriterion = {
     key,

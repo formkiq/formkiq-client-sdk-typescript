@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { SetClassificationRequest } from 'formkiq-client-sdk-typescript';
+import { SetClassificationRequest } from '@formkiq/client-sdk-typescript';
 
 const instance: SetClassificationRequest = {
     classification,

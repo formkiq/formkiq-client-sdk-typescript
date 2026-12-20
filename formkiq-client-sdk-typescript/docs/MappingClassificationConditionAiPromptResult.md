@@ -15,7 +15,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { MappingClassificationConditionAiPromptResult } from 'formkiq-client-sdk-typescript';
+import { MappingClassificationConditionAiPromptResult } from '@formkiq/client-sdk-typescript';
 
 const instance: MappingClassificationConditionAiPromptResult = {
     sourceType,

@@ -13,7 +13,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddWorkflowRequest } from 'formkiq-client-sdk-typescript';
+import { AddWorkflowRequest } from '@formkiq/client-sdk-typescript';
 
 const instance: AddWorkflowRequest = {
     name,

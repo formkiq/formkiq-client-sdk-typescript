@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { VoidDocusignEnvelopeRequest } from 'formkiq-client-sdk-typescript';
+import { VoidDocusignEnvelopeRequest } from '@formkiq/client-sdk-typescript';
 
 const instance: VoidDocusignEnvelopeRequest = {
     voidedReason,

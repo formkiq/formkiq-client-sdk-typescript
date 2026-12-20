@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { GetLocalesResponse } from 'formkiq-client-sdk-typescript';
+import { GetLocalesResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: GetLocalesResponse = {
     next,

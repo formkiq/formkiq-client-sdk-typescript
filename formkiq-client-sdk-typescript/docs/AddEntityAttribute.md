@@ -15,7 +15,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddEntityAttribute } from 'formkiq-client-sdk-typescript';
+import { AddEntityAttribute } from '@formkiq/client-sdk-typescript';
 
 const instance: AddEntityAttribute = {
     key,

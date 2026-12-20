@@ -17,7 +17,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddDocumentAttributeValue } from 'formkiq-client-sdk-typescript';
+import { AddDocumentAttributeValue } from '@formkiq/client-sdk-typescript';
 
 const instance: AddDocumentAttributeValue = {
     jsonValue,

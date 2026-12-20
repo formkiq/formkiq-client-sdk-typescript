@@ -18,7 +18,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocumentReviewDecision } from 'formkiq-client-sdk-typescript';
+import { DocumentReviewDecision } from '@formkiq/client-sdk-typescript';
 
 const instance: DocumentReviewDecision = {
     documentId,

@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { GetDocumentSyncResponse } from 'formkiq-client-sdk-typescript';
+import { GetDocumentSyncResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: GetDocumentSyncResponse = {
     next,

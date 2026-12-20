@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { WorkflowDocument } from 'formkiq-client-sdk-typescript';
+import { WorkflowDocument } from '@formkiq/client-sdk-typescript';
 
 const instance: WorkflowDocument = {
     workflow,

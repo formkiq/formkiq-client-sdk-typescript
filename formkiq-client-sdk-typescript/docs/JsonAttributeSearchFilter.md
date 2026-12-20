@@ -18,7 +18,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { JsonAttributeSearchFilter } from 'formkiq-client-sdk-typescript';
+import { JsonAttributeSearchFilter } from '@formkiq/client-sdk-typescript';
 
 const instance: JsonAttributeSearchFilter = {
     path,

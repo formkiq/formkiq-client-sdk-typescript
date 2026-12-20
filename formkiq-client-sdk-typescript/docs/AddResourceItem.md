@@ -15,7 +15,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddResourceItem } from 'formkiq-client-sdk-typescript';
+import { AddResourceItem } from '@formkiq/client-sdk-typescript';
 
 const instance: AddResourceItem = {
     itemType,

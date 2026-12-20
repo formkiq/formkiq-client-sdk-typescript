@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { UpdateMatchingDocumentTagsResponse } from 'formkiq-client-sdk-typescript';
+import { UpdateMatchingDocumentTagsResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: UpdateMatchingDocumentTagsResponse = {
     message,

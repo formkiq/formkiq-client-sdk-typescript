@@ -15,7 +15,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddApiKeyRequest } from 'formkiq-client-sdk-typescript';
+import { AddApiKeyRequest } from '@formkiq/client-sdk-typescript';
 
 const instance: AddApiKeyRequest = {
     name,

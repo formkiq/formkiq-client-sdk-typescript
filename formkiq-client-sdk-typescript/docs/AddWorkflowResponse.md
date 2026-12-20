@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddWorkflowResponse } from 'formkiq-client-sdk-typescript';
+import { AddWorkflowResponse } from '@formkiq/client-sdk-typescript';
 
 const instance: AddWorkflowResponse = {
     workflowId,

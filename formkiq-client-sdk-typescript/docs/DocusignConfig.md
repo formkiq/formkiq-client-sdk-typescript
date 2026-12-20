@@ -5,6 +5,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
+**accountId** | **string** | Account identifier used to match an explicitly supplied accountId query parameter. It is optional for the default docusign configuration and required for each additionalDocusignAccounts entry. Setting this field alone does not override provider account discovery. Requests omitting accountId retain the default configuration and first-account behavior. | [optional] [default to undefined]
 **environment** | [**DocusignEnvironment**](DocusignEnvironment.md) |  | [optional] [default to undefined]
 **userId** | **string** | Docusign UserId | [optional] [default to undefined]
 **integrationKey** | **string** | Docusign Integration Key or ClientId | [optional] [default to undefined]
@@ -15,9 +16,10 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { DocusignConfig } from 'formkiq-client-sdk-typescript';
+import { DocusignConfig } from '@formkiq/client-sdk-typescript';
 
 const instance: DocusignConfig = {
+    accountId,
     environment,
     userId,
     integrationKey,

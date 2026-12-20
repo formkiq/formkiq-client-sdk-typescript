@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 ## Example
 
 ```typescript
-import { AddDocumentWorkflowDecisionsRequest } from 'formkiq-client-sdk-typescript';
+import { AddDocumentWorkflowDecisionsRequest } from '@formkiq/client-sdk-typescript';
 
 const instance: AddDocumentWorkflowDecisionsRequest = {
     comments,
